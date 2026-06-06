@@ -1,0 +1,60 @@
+Term,Meaning,Category,Difficulty
+EHR,Electronic Health Record: a digital version of a patient's complete medical history managed by healthcare providers,MedicalSoftware,Beginner
+EMR,Electronic Medical Record: a digital chart from a single healthcare provider practice,MedicalSoftware,Beginner
+HL7,Health Level 7: international standards for exchanging clinical and administrative healthcare information,MedicalSoftware,Intermediate
+FHIR,Fast Healthcare Interoperability Resources: a modern HL7 standard for exchanging health data via REST APIs,MedicalSoftware,Intermediate
+ICD code,International Classification of Diseases code: a standardized code representing diagnoses and clinical conditions,MedicalSoftware,Intermediate
+CPT code,Current Procedural Terminology code: a standardized code identifying medical procedures for billing purposes,MedicalSoftware,Intermediate
+SNOMED CT,A comprehensive multilingual clinical healthcare terminology standard for representing clinical concepts,MedicalSoftware,Advanced
+LOINC,Logical Observation Identifiers Names and Codes: a standard for identifying medical laboratory and clinical observations,MedicalSoftware,Advanced
+DICOM,Digital Imaging and Communications in Medicine: a standard for medical imaging data storage and transmission,MedicalSoftware,Advanced
+HIPAA,Health Insurance Portability and Accountability Act: US law protecting patient health information privacy,MedicalSoftware,Intermediate
+PHI,Protected Health Information: individually identifiable health data protected under HIPAA,MedicalSoftware,Intermediate
+de-identification,Removing all patient identifiers from health data so it cannot be traced back to any individual,MedicalSoftware,Advanced
+clinical data repository,A centralized database storing patient data from multiple systems for unified clinical access,MedicalSoftware,Advanced
+interoperability,The ability of different health IT systems to exchange and meaningfully use shared patient data,MedicalSoftware,Intermediate
+data exchange,The transfer of structured health information between different healthcare organizations or systems,MedicalSoftware,Intermediate
+patient portal,A secure online platform allowing patients to access their health records and communicate with providers,MedicalSoftware,Beginner
+care coordination,Organizing patient care activities across multiple providers and settings to achieve safe outcomes,MedicalSoftware,Intermediate
+care pathway,A standardized evidence-based plan outlining the typical sequence of care for a specific condition,MedicalSoftware,Advanced
+clinical decision support,Systems providing real-time knowledge and patient data to assist clinicians in decision-making,MedicalSoftware,Advanced
+adverse event,An unexpected harmful outcome experienced by a patient during or after medical care,MedicalSoftware,Intermediate
+medication reconciliation,Comparing a patient's medication orders to all medications the patient is currently taking,MedicalSoftware,Advanced
+drug interaction,An effect occurring when two or more medications influence each other's activity in the body,MedicalSoftware,Intermediate
+contraindication,A condition or factor making a particular treatment inadvisable for a specific patient,MedicalSoftware,Intermediate
+formulary,A list of prescription drugs covered by a health plan for reimbursement,MedicalSoftware,Intermediate
+prior authorization,A requirement that a provider obtain payer approval before prescribing a specific treatment,MedicalSoftware,Advanced
+claims processing,The workflow of submitting / adjudicating and paying health insurance claims,MedicalSoftware,Intermediate
+revenue cycle management,The financial process covering patient registration / billing and collections in healthcare organizations,MedicalSoftware,Advanced
+master patient index,A database linking patient records across all systems within a healthcare organization,MedicalSoftware,Advanced
+patient matching,Identifying and linking records belonging to the same patient across different health systems,MedicalSoftware,Advanced
+duplicate record,Multiple separate system entries for the same patient requiring identification and reconciliation,MedicalSoftware,Intermediate
+data quality,The degree to which health data is accurate / complete / timely and consistent for clinical use,MedicalSoftware,Intermediate
+regulatory compliance,Adhering to laws and standards governing healthcare information technology systems,MedicalSoftware,Intermediate
+FDA clearance,Authorization from the US Food and Drug Administration allowing a medical device to be marketed,MedicalSoftware,Advanced
+CE marking,A certification indicating a medical device conforms to European health / safety and environmental standards,MedicalSoftware,Advanced
+SaMD,Software as a Medical Device: software intended to diagnose / treat or monitor a medical condition,MedicalSoftware,Advanced
+IEC 62304,An international standard defining software development lifecycle processes for medical device software,MedicalSoftware,Advanced
+risk management,A systematic process for identifying / evaluating and controlling risks in medical software per ISO 14971,MedicalSoftware,Advanced
+hazard,A potential source of harm in a medical device or health information technology system,MedicalSoftware,Intermediate
+severity classification,Rating the potential level of patient harm from a software failure for risk management purposes,MedicalSoftware,Advanced
+usability engineering,Applying human factors principles to medical software design following IEC 62366 standard,MedicalSoftware,Advanced
+verification,Confirming that a medical software system meets its specified design and functional requirements,MedicalSoftware,Advanced
+validation,Confirming that a medical software system meets its intended use and real user needs in practice,MedicalSoftware,Advanced
+test traceability,Linking test cases to requirements to demonstrate complete test coverage for regulatory submissions,MedicalSoftware,Advanced
+change control,A formal process ensuring all changes to validated medical software are reviewed and fully documented,MedicalSoftware,Advanced
+CAPA,Corrective and Preventive Action: a process addressing root causes of quality problems to prevent recurrence,MedicalSoftware,Advanced
+quality management system,A documented system of policies and procedures ensuring consistent medical product quality,MedicalSoftware,Advanced
+ISO 13485,An international standard for quality management systems in medical device manufacturing organizations,MedicalSoftware,Advanced
+traceability matrix,A document mapping requirements to design elements / test cases and recorded test results,MedicalSoftware,Advanced
+installation qualification,Testing confirming that medical software is installed correctly in its intended deployment environment,MedicalSoftware,Advanced
+operational qualification,Testing confirming that medical software operates correctly and reliably in the deployment environment,MedicalSoftware,Advanced
+design history file,A compilation of records describing the complete design history of a finished medical device,MedicalSoftware,Advanced
+technical file,Documentation demonstrating that a medical device meets all applicable regulatory requirements in Europe,MedicalSoftware,Advanced
+post-market surveillance,Ongoing monitoring of a deployed medical device's performance and patient safety after market release,MedicalSoftware,Advanced
+incident reporting,The formal process of notifying regulatory authorities of serious adverse events involving a medical device,MedicalSoftware,Advanced
+audit log (medical),A chronological record of all access and changes to patient data for compliance and investigation purposes,MedicalSoftware,Intermediate
+access control (medical),Mechanisms restricting which healthcare users can view or modify specific patient records,MedicalSoftware,Intermediate
+anonymization,Irreversibly altering patient data so that individuals cannot be identified by any reasonable means,MedicalSoftware,Advanced
+pseudonymization,Replacing patient identifiers with artificial codes while retaining the ability to re-identify when authorized,MedicalSoftware,Advanced
+health data breach,An unauthorized access to or disclosure of protected health information requiring notification,MedicalSoftware,Advanced

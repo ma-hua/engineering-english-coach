@@ -1,0 +1,78 @@
+Term,Meaning,Category,Difficulty
+Azure DevOps,Microsoft's integrated platform for planning / developing / testing and delivering software,AzureDevOps,Beginner
+Azure Boards,The Azure DevOps service for agile planning / tracking work items / sprints and backlogs,AzureDevOps,Beginner
+Azure Repos,The Azure DevOps service providing Git or TFVC source code repositories,AzureDevOps,Beginner
+Azure Pipelines,The Azure DevOps service for building and deploying applications via YAML or classic pipelines,AzureDevOps,Beginner
+Azure Test Plans,The Azure DevOps service for manual / exploratory and automated test management,AzureDevOps,Intermediate
+Azure Artifacts,The Azure DevOps service hosting package feeds for NuGet / npm and Maven packages,AzureDevOps,Intermediate
+work item,A trackable unit of work in Azure Boards such as an Epic / Feature / User Story or Task,AzureDevOps,Beginner
+work item type,The category of a work item (Epic / Feature / User Story / Task / Bug / Test Case),AzureDevOps,Beginner
+area path,A hierarchical field in Azure Boards used to categorize work items by team or product area,AzureDevOps,Intermediate
+iteration path,A hierarchical field representing a sprint or release cycle used for scheduling in Azure Boards,AzureDevOps,Intermediate
+team project,A container in Azure DevOps organizing related repositories / boards and pipelines,AzureDevOps,Beginner
+organization,The top-level container in Azure DevOps managing users / projects and billing settings,AzureDevOps,Beginner
+classic pipeline,A GUI-based pipeline definition in Azure Pipelines managed through the web interface,AzureDevOps,Beginner
+build pipeline,An Azure Pipelines configuration that compiles / tests and packages an application artifact,AzureDevOps,Beginner
+release pipeline,An Azure Pipelines configuration that deploys artifacts to one or more environments,AzureDevOps,Intermediate
+stage,A logical phase in an Azure Pipeline such as Build / Test / Staging or Production,AzureDevOps,Beginner
+job,A collection of pipeline steps that run sequentially on a single agent within a stage,AzureDevOps,Beginner
+step,An individual task or script within a pipeline job that performs one specific action,AzureDevOps,Beginner
+task,A pre-built pipeline step provided by Microsoft or the marketplace (e.g. DotNetCoreCLI@2),AzureDevOps,Beginner
+agent pool,A collection of CI/CD agents available to execute pipeline jobs on demand,AzureDevOps,Intermediate
+hosted agent,A Microsoft-managed cloud-based pipeline agent with a fresh isolated environment per run,AzureDevOps,Intermediate
+self-hosted agent,A pipeline agent managed by the team running on team-owned infrastructure,AzureDevOps,Intermediate
+artifact feed,A package repository in Azure Artifacts for hosting and sharing packages within the organization,AzureDevOps,Intermediate
+upstream source,A connected external package source that Azure Artifacts proxies and caches locally,AzureDevOps,Advanced
+pull request policy,A rule enforced on pull requests such as required reviewers or mandatory build validation,AzureDevOps,Intermediate
+branch policy,A set of enforcements on a Git branch controlling direct pushes and merge requirements,AzureDevOps,Intermediate
+required reviewer,A person or group that must approve a pull request before it can be merged,AzureDevOps,Beginner
+auto-complete,A pull request setting that automatically merges the PR when all configured policies are satisfied,AzureDevOps,Intermediate
+squash merge,Combining all commits from a feature branch into a single commit on the target branch,AzureDevOps,Intermediate
+rebase merge,Replaying commits from a feature branch on top of the target branch for a linear history,AzureDevOps,Intermediate
+merge strategy,The policy controlling how pull requests are integrated into a target branch,AzureDevOps,Intermediate
+deployment environment,An Azure Pipelines deployment target with approval gates / history and access controls,AzureDevOps,Intermediate
+approval gate,A manual or automated check that must pass before a deployment to an environment proceeds,AzureDevOps,Intermediate
+deployment group,A set of machines registered in Azure Pipelines used as named deployment targets,AzureDevOps,Advanced
+service connection,A stored credential in Azure DevOps that pipelines use to authenticate with external services,AzureDevOps,Intermediate
+variable group,A collection of variables shared and reused across multiple pipelines in Azure DevOps,AzureDevOps,Intermediate
+pipeline variable,A name-value pair available to all jobs and steps within a pipeline run,AzureDevOps,Beginner
+secret variable,A pipeline variable whose value is masked in logs and not exposed to scripts by default,AzureDevOps,Intermediate
+runtime parameter,A user-supplied input value passed to a pipeline at the time it is triggered,AzureDevOps,Intermediate
+CI trigger,A trigger that automatically starts a pipeline when code is pushed to a specified branch,AzureDevOps,Beginner
+PR trigger,A trigger that runs a validation pipeline when a pull request is opened or updated,AzureDevOps,Beginner
+scheduled trigger,A trigger that starts a pipeline run at a configured recurring time interval,AzureDevOps,Intermediate
+pipeline template,A reusable YAML file defining common pipeline steps that can be imported by other pipelines,AzureDevOps,Intermediate
+pipeline library,A collection of variable groups and secure files accessible across an Azure DevOps project,AzureDevOps,Intermediate
+test run,A set of test case executions recorded in Azure Test Plans during a testing session,AzureDevOps,Intermediate
+test plan,A grouping of test suites and cases organised by release or feature in Azure Test Plans,AzureDevOps,Intermediate
+test suite,A collection of related test cases grouped under a test plan in Azure Test Plans,AzureDevOps,Beginner
+test case,A documented set of steps and expected results validating a specific system behaviour,AzureDevOps,Beginner
+test configuration,A combination of OS / browser and device settings applied when running test cases,AzureDevOps,Intermediate
+bug linking,Associating a defect work item with the failing test case that discovered it in Azure Test Plans,AzureDevOps,Intermediate
+query,A saved filter in Azure Boards returning work items matching specific field criteria,AzureDevOps,Beginner
+delivery plan,A visual timeline in Azure DevOps showing team work items distributed across sprints,AzureDevOps,Intermediate
+velocity widget,A dashboard widget in Azure Boards showing story points completed per sprint over time,AzureDevOps,Intermediate
+sprint burndown widget,A dashboard widget showing remaining work in the current sprint plotted against time,AzureDevOps,Intermediate
+wiki,A built-in documentation space in Azure DevOps for writing team and project documentation,AzureDevOps,Beginner
+permissions,Access controls in Azure DevOps defining what actions users and groups are allowed to perform,AzureDevOps,Intermediate
+security group,A group of users in Azure DevOps sharing common permission and access settings,AzureDevOps,Intermediate
+stakeholder access,A free Azure DevOps access level allowing users to view and comment but not write code,AzureDevOps,Beginner
+basic access,The standard Azure DevOps access level required for full development and testing features,AzureDevOps,Beginner
+advanced security,GitHub Advanced Security integrated into Azure DevOps for code scanning and secret detection,AzureDevOps,Advanced
+dependency tracking,Linking work items to explicitly represent dependencies between tasks or across teams,AzureDevOps,Intermediate
+work item template,A pre-filled work item form in Azure Boards used to quickly create common item types,AzureDevOps,Intermediate
+Epic work item,The highest-level work item type in Azure DevOps representing a large body of business work,AzureDevOps,Beginner
+Feature work item,A mid-level work item type in Azure DevOps representing a significant product capability,AzureDevOps,Beginner
+User Story work item,A work item type in Azure DevOps describing a user need written in story format,AzureDevOps,Beginner
+Task work item,A work item type in Azure DevOps representing a concrete unit of implementation work,AzureDevOps,Beginner
+Bug work item,A work item type in Azure DevOps tracking a defect or unexpected product behaviour,AzureDevOps,Beginner
+sprint capacity,The total available work hours per team member in a sprint configured in Azure Boards,AzureDevOps,Intermediate
+release definition,A classic release pipeline in Azure Pipelines defining all deployment stages and approval gates,AzureDevOps,Intermediate
+deployment slot,An Azure App Service feature allowing staging deployments and zero-downtime slot swapping,AzureDevOps,Advanced
+slot swap,Exchanging the content of two Azure App Service deployment slots for a zero-downtime release,AzureDevOps,Advanced
+environments in YAML,Named deployment targets defined in YAML pipelines with associated approval and check policies,AzureDevOps,Advanced
+checks,Automated or manual validations configured on environments that must pass before deployment proceeds,AzureDevOps,Intermediate
+multi-stage pipeline,An Azure Pipelines YAML pipeline with multiple distinct stages each deploying to a different environment,AzureDevOps,Advanced
+pipeline run,A single execution of an Azure Pipeline triggered manually or by a configured trigger event,AzureDevOps,Beginner
+retention policy,A configuration in Azure DevOps specifying how long pipeline run artifacts and logs are kept,AzureDevOps,Intermediate
+test results dashboard,A built-in Azure DevOps view showing pass/fail rates and test execution trends over time,AzureDevOps,Intermediate

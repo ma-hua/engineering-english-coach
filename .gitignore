@@ -1,0 +1,128 @@
+# ===========================
+# .NET / ASP.NET Core
+# ===========================
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+obj/
+bin/
+*.swp
+*~
+.build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.pidb
+*.svclog
+*.scc
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+orleans.codegen.cs
+Generated\ Files/
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+csx/
+*.build.csdef
+ecf/
+rcf/
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt
+*.appx
+artifacts/
+$tf/
+_TeamCity*
+*.dotCover
+.axoCover/
+*.coverage
+*.coveragexml
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+TestResult.xml
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestStore/
+AutoTest.Net/
+*.dbmdl
+*.dbproj.schemaview
+*.pfx
+*.publishsettings
+node_modules/
+.sass-cache/
+.vagrant/
+.idea/
+.vscode/
+!.vscode/extensions.json
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ===========================
+# Secrets & Configuration
+# ===========================
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+.env
+.env.local
+.env.*.local
+
+# ===========================
+# Angular / Node
+# ===========================
+node_modules/
+dist/
+tmp/
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/.nyc_output
+.DS_Store
+Thumbs.db
+.tsbuildinfo
+.angular/
+**/.angular/
+
+# ===========================
+# OS files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Test output
+# ===========================
+TestResults/
+coverage/
+*.trx
+playwright-report/
+test-results/

@@ -1,0 +1,21 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+}
+
+// Utility
+.full-width { width: 100%; }
+.spacer { flex: 1 1 auto; }
+.text-center { text-align: center; }
+.mt-16 { margin-top: 16px; }
+.mt-24 { margin-top: 24px; }
+.mb-16 { margin-bottom: 16px; }
+.gap-16 { gap: 16px; }
+.flex-row { display: flex; flex-direction: row; align-items: center; }
+.flex-col { display: flex; flex-direction: column; }
+.flex-1 { flex: 1; }
+
+// Speak / pronunciation buttons
+.speak-btn { transform: scale(0.85); opacity: 0.6; transition: opacity 0.2s; margin-left: 4px; }
+.speak-btn:hover { opacity: 1; }

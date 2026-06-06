@@ -1,0 +1,95 @@
+Term,Meaning,Category,Difficulty
+sprint,A fixed time period (usually 2 weeks) during which a team delivers a working product increment,Scrum,Beginner
+sprint planning,A ceremony where the team selects backlog items and creates a sprint goal,Scrum,Beginner
+sprint goal,A short objective summarizing what the team aims to achieve in a sprint,Scrum,Beginner
+sprint review,A meeting at the end of a sprint where completed work is demonstrated to stakeholders,Scrum,Beginner
+daily scrum,A 15-minute daily meeting where team members synchronize work and identify blockers,Scrum,Beginner
+product backlog,An ordered list of all desired features and improvements for the product,Scrum,Beginner
+sprint backlog,The set of product backlog items selected for the current sprint,Scrum,Beginner
+scrum master,A servant-leader who facilitates scrum events and removes impediments for the team,Scrum,Beginner
+product owner,The person responsible for maximizing product value and managing the product backlog,Scrum,Beginner
+development team,The cross-functional group responsible for delivering potentially shippable increments,Scrum,Beginner
+scrum team,The collective group consisting of product owner / scrum master and development team,Scrum,Beginner
+story point,A unit of estimation representing the relative effort required to complete a user story,Scrum,Beginner
+user story,A short description of a feature written from the perspective of an end user,Scrum,Beginner
+product goal,A long-term objective that gives direction and purpose to the scrum team,Scrum,Intermediate
+sprint cancellation,Stopping a sprint before its timebox ends when the sprint goal becomes obsolete,Scrum,Advanced
+definition of ready,A shared agreement on criteria a backlog item must meet before entering a sprint,Scrum,Intermediate
+capacity,The total available work hours a team has in a sprint based on member availability,Scrum,Beginner
+backlog item,A single entry in the product backlog representing a unit of work or requirement,Scrum,Beginner
+scrum board,A visual tool showing the state of sprint backlog items across columns like To Do / In Progress / Done,Scrum,Beginner
+burnup chart,A chart showing cumulative work completed over time toward a total scope target,Scrum,Intermediate
+forecast,The team's prediction of how much work they can complete in a sprint based on capacity and velocity,Scrum,Intermediate
+release planning,The process of aligning sprint deliverables to a product release schedule,Scrum,Intermediate
+spike,A time-boxed research task used to resolve uncertainty or explore a technical solution,Scrum,Intermediate
+decompose,To break a large backlog item into smaller independently deliverable pieces,Scrum,Intermediate
+relative estimation,Estimating effort by comparing items to each other rather than using absolute time units,Scrum,Intermediate
+planning poker,A consensus-based estimation technique using numbered cards to encourage discussion,Scrum,Beginner
+fibonacci sequence,The progression (1 2 3 5 8 13 21) commonly used for story point estimation,Scrum,Beginner
+sprint commitment,The team's agreement on which backlog items they intend to complete within a sprint,Scrum,Beginner
+scrum ceremony,Any of the four formal scrum events: planning / daily scrum / review or retrospective,Scrum,Beginner
+potentially shippable,Code that meets quality standards and could be released to users at any time,Scrum,Intermediate
+cross-functional team,A team with all skills needed to deliver a complete product increment independently,Scrum,Beginner
+self-organizing team,A team that determines how to accomplish its work without requiring external direction,Scrum,Intermediate
+empirical process,A method of control based on transparency / inspection and adaptation rather than prediction,Scrum,Intermediate
+adaptation,Adjusting the process or product when inspection reveals unacceptable deviation from the goal,Scrum,Intermediate
+transparency,Making all aspects of the scrum process visible to those responsible for the outcome,Scrum,Beginner
+inspection,Regularly examining scrum artefacts and progress toward goals to detect undesirable variances,Scrum,Intermediate
+scrum values,The five values guiding scrum: commitment / focus / openness / respect and courage,Scrum,Beginner
+iteration,A repeated development cycle of fixed length producing a potentially shippable working increment,Scrum,Beginner
+cycle time,The time elapsed from when work on an item begins to when it is completed,Scrum,Intermediate
+lead time,The time elapsed from when a request is created to when it is fulfilled and delivered,Scrum,Intermediate
+work in progress,Tasks that have been started but not yet completed within a sprint or workflow,Scrum,Beginner
+impediment backlog,A separate list tracking all blockers and obstacles the scrum master must resolve,Scrum,Intermediate
+mob programming,A practice where the entire team works together on one task at one workstation at one time,Scrum,Advanced
+pair programming,Two developers working simultaneously on the same code using one machine,Scrum,Intermediate
+sustainable pace,Working at a rate the team can maintain indefinitely without burnout or quality decline,Scrum,Beginner
+yesterday's weather,Using the previous sprint's velocity as the forecast for the next sprint,Scrum,Intermediate
+story mapping,A visual technique for organizing user stories around the sequence of the user's journey,Scrum,Intermediate
+minimum viable product,The simplest version of a product that delivers enough value to satisfy early users,Scrum,Beginner
+sprint zero,A preparatory sprint used to set up infrastructure and tooling before development begins,Scrum,Intermediate
+technical spike,A spike focused on resolving a technical uncertainty or creating a proof of concept,Scrum,Intermediate
+scope creep,The uncontrolled expansion of project scope without corresponding adjustment to timeline or resources,Scrum,Beginner
+gold plating,Adding unnecessary features or refinements beyond what the user story actually requires,Scrum,Intermediate
+product roadmap,A strategic plan showing how the product will evolve across future sprints and releases,Scrum,Intermediate
+value stream,The complete sequence of activities required to deliver value from idea to customer,Scrum,Intermediate
+cumulative flow diagram,A chart showing the number of items in each workflow stage over time,Scrum,Advanced
+swarming,Multiple team members collaborating simultaneously on a single high-priority item to finish it faster,Scrum,Intermediate
+WIP limit,A constraint on the maximum number of items allowed in a workflow stage at one time,Scrum,Intermediate
+kaizen,A philosophy of continuous small improvements applied to processes and team workflows,Scrum,Intermediate
+retrospective action,A concrete improvement task agreed upon during a retrospective with an assigned owner,Scrum,Beginner
+safety check,A quick anonymous survey at the start of a retrospective to gauge psychological safety,Scrum,Intermediate
+dot voting,A prioritisation technique where participants place sticker dots next to preferred options,Scrum,Beginner
+parking lot,A designated space to capture off-topic ideas or issues for later discussion outside the meeting,Scrum,Beginner
+swim lane,A horizontal band in a board used to categorise tasks by type or team owner,Scrum,Intermediate
+ice box,A backlog section for items that are deprioritised indefinitely with no current plan,Scrum,Advanced
+RICE score,A prioritisation framework scoring items on Reach / Impact / Confidence and Effort,Scrum,Advanced
+MoSCoW,A prioritisation technique categorising requirements as Must / Should / Could and Won't have,Scrum,Intermediate
+refinement session,A scheduled meeting where the team reviews and prepares upcoming backlog items for future sprints,Scrum,Beginner
+sprint health,An overall assessment of a sprint's progress at a given point in the sprint,Scrum,Beginner
+grooming,Informal term for backlog refinement: preparing backlog items for future sprints,Scrum,Beginner
+release burndown,A chart tracking remaining work in story points against a target release date,Scrum,Intermediate
+squad,A small autonomous cross-functional team aligned around a product or feature area,Scrum,Intermediate
+tribe,A collection of squads working in related areas of a product sharing a common mission,Scrum,Advanced
+chapter,A group of people across squads who share a specialty or skill (e.g. all front-end developers),Scrum,Advanced
+guild,A community of interest across tribes sharing knowledge on a particular topic or practice,Scrum,Advanced
+servant leadership,A leadership style focused on supporting and empowering the team rather than directing them,Scrum,Intermediate
+facilitation,The practice of guiding a group through a structured process to reach a shared goal,Scrum,Intermediate
+timeboxed meeting,A meeting with a fixed maximum duration enforced by the facilitator,Scrum,Beginner
+team charter,A document defining the team's purpose / values / working agreements and shared goals,Scrum,Intermediate
+working agreement,A set of team norms and expectations defined collaboratively by all team members,Scrum,Beginner
+team norm,An agreed-upon rule of behaviour that guides how the team works together,Scrum,Beginner
+estimation accuracy,How closely the team's story point estimates match the actual effort required,Scrum,Intermediate
+velocity deviation,The variance between predicted and actual velocity in a sprint over multiple sprints,Scrum,Advanced
+now next later,A lightweight roadmap format showing prioritised work in three time horizons,Scrum,Intermediate
+risk board,A visual tool tracking identified risks and their mitigation actions across the team,Scrum,Intermediate
+done done,A colloquial term meaning a deliverable that fully meets all acceptance criteria and definition of done,Scrum,Intermediate
+backlog prioritization,The ongoing process of ordering backlog items by business value and strategic importance,Scrum,Beginner
+sprint demo,An informal term for the sprint review where the team showcases completed work,Scrum,Beginner
+hardening sprint,A sprint focused on bug fixes and technical debt rather than delivering new features,Scrum,Advanced
+team velocity trend,The pattern of velocity changes across multiple sprints indicating team improvement or decline,Scrum,Advanced
+niko niko calendar,A happiness tracking chart where team members rate their daily mood,Scrum,Advanced
+flow efficiency,The ratio of active work time to total elapsed time for a work item,Scrum,Advanced
+delivery cadence,The regular rhythm at which a team releases working software to users,Scrum,Intermediate
+increment review,Stakeholder inspection of a potentially shippable product increment at the sprint boundary,Scrum,Intermediate
+sprint planning capacity,The portion of team capacity reserved for planning and ceremony overhead in a sprint,Scrum,Intermediate

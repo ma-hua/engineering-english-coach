@@ -1,0 +1,103 @@
+@if (sessionComplete()) {
+  <div class="summary text-center">
+    <h1>Session Complete!</h1>
+    <p>You reviewed {{ totalWords() }} words today.</p>
+    <div class="results-grid mt-24">
+      <div class="result-box know">
+        <mat-icon>check_circle</mat-icon>
+        <span>{{ knowCount() }}</span>
+        <label>Know</label>
+      </div>
+      <div class="result-box unsure">
+        <mat-icon>help</mat-icon>
+        <span>{{ unsureCount() }}</span>
+        <label>Unsure</label>
+      </div>
+      <div class="result-box dont-know">
+        <mat-icon>cancel</mat-icon>
+        <span>{{ dontKnowCount() }}</span>
+        <label>Don't Know</label>
+      </div>
+    </div>
+    <button mat-flat-button color="primary" class="mt-24" (click)="restart()">
+      Review Again
+    </button>
+  </div>
+} @else if (words().length === 0) {
+  <div class="text-center mt-24">
+    <mat-icon style="font-size: 64px; height: 64px; width: 64px; color: #9e9e9e;">celebration</mat-icon>
+    <h2>Nothing to review today!</h2>
+    <p>All caught up. Come back tomorrow.</p>
+  </div>
+} @else if (currentWord(); as word) {
+  <div class="session-container">
+    <div class="flex-row mb-16">
+      <span>{{ currentIndex() + 1 }} / {{ totalWords() }}</span>
+      <span class="spacer"></span>
+      <span>{{ word.categoryName }} · {{ word.difficultyName }}</span>
+    </div>
+    <mat-progress-bar mode="determinate" [value]="progress()" class="mb-24" />
+
+    <mat-card class="review-card">
+      <mat-card-header>
+        <mat-card-title class="term">
+          {{ word.term }}
+          <button mat-icon-button (click)="speak(word.term)" title="Listen to pronunciation">
+            <mat-icon>volume_up</mat-icon>
+          </button>
+        </mat-card-title>
+        <mat-card-subtitle>{{ word.categoryName }}</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-content>
+        @if (!showAnswer()) {
+          <div class="flex-row gap-16 mt-16">
+            <button mat-stroked-button class="flex-1" (click)="revealAnswer()">
+              Show Answer
+            </button>
+            <button mat-stroked-button (click)="speakWordWithMeaning()" title="Listen to word and meaning">
+              <mat-icon>volume_up</mat-icon> Listen
+            </button>
+          </div>
+        } @else {
+          <div class="answer mt-16">
+            <div class="flex-row">
+              <p class="meaning">{{ word.meaning }}</p>
+              <button mat-icon-button (click)="speak(word.meaning)" title="Listen to meaning">
+                <mat-icon>volume_up</mat-icon>
+              </button>
+            </div>
+            @if (word.chineseMeaning) {
+              <p class="chinese-meaning">{{ word.chineseMeaning }}</p>
+            }
+            @if (word.aiExamples?.length) {
+              <div class="examples mt-16">
+                <strong>Examples:</strong>
+                @for (ex of word.aiExamples; track ex.contextName) {
+                  <p class="example-sentence flex-row">
+                    <span>{{ ex.contextName }}: {{ ex.sentence }}</span>
+                    <button mat-icon-button (click)="speak(ex.sentence)" title="Listen">
+                      <mat-icon>volume_up</mat-icon>
+                    </button>
+                  </p>
+                }
+              </div>
+            }
+          </div>
+
+          <div class="result-buttons mt-24 flex-row gap-16">
+            <button mat-flat-button color="warn" class="flex-1" (click)="submitResult('DontKnow')">
+              <mat-icon>close</mat-icon> Don't Know
+            </button>
+            <button mat-flat-button color="accent" class="flex-1" (click)="submitResult('Unsure')">
+              <mat-icon>help_outline</mat-icon> Unsure
+            </button>
+            <button mat-flat-button color="primary" class="flex-1" (click)="submitResult('Know')">
+              <mat-icon>check</mat-icon> Know It
+            </button>
+          </div>
+        }
+      </mat-card-content>
+    </mat-card>
+  </div>
+}

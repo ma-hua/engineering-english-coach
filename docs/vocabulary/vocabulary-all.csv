@@ -1,0 +1,775 @@
+Term,Meaning,Category,Difficulty
+sprint,A fixed time period (usually 2 weeks) during which a team delivers a working product increment,Scrum,Beginner
+sprint planning,A ceremony where the team selects backlog items and creates a sprint goal,Scrum,Beginner
+sprint goal,A short objective summarizing what the team aims to achieve in a sprint,Scrum,Beginner
+sprint review,A meeting at the end of a sprint where completed work is demonstrated to stakeholders,Scrum,Beginner
+daily scrum,A 15-minute daily meeting where team members synchronize work and identify blockers,Scrum,Beginner
+product backlog,An ordered list of all desired features and improvements for the product,Scrum,Beginner
+sprint backlog,The set of product backlog items selected for the current sprint,Scrum,Beginner
+scrum master,A servant-leader who facilitates scrum events and removes impediments for the team,Scrum,Beginner
+product owner,The person responsible for maximizing product value and managing the product backlog,Scrum,Beginner
+development team,The cross-functional group responsible for delivering potentially shippable increments,Scrum,Beginner
+scrum team,The collective group consisting of product owner / scrum master and development team,Scrum,Beginner
+story point,A unit of estimation representing the relative effort required to complete a user story,Scrum,Beginner
+user story,A short description of a feature written from the perspective of an end user,Scrum,Beginner
+product goal,A long-term objective that gives direction and purpose to the scrum team,Scrum,Intermediate
+sprint cancellation,Stopping a sprint before its timebox ends when the sprint goal becomes obsolete,Scrum,Advanced
+definition of ready,A shared agreement on criteria a backlog item must meet before entering a sprint,Scrum,Intermediate
+capacity,The total available work hours a team has in a sprint based on member availability,Scrum,Beginner
+backlog item,A single entry in the product backlog representing a unit of work or requirement,Scrum,Beginner
+scrum board,A visual tool showing the state of sprint backlog items across columns like To Do / In Progress / Done,Scrum,Beginner
+burnup chart,A chart showing cumulative work completed over time toward a total scope target,Scrum,Intermediate
+forecast,The team's prediction of how much work they can complete in a sprint based on capacity and velocity,Scrum,Intermediate
+release planning,The process of aligning sprint deliverables to a product release schedule,Scrum,Intermediate
+spike,A time-boxed research task used to resolve uncertainty or explore a technical solution,Scrum,Intermediate
+decompose,To break a large backlog item into smaller independently deliverable pieces,Scrum,Intermediate
+relative estimation,Estimating effort by comparing items to each other rather than using absolute time units,Scrum,Intermediate
+planning poker,A consensus-based estimation technique using numbered cards to encourage discussion,Scrum,Beginner
+fibonacci sequence,The progression (1 2 3 5 8 13 21) commonly used for story point estimation,Scrum,Beginner
+sprint commitment,The team's agreement on which backlog items they intend to complete within a sprint,Scrum,Beginner
+scrum ceremony,Any of the four formal scrum events: planning / daily scrum / review or retrospective,Scrum,Beginner
+potentially shippable,Code that meets quality standards and could be released to users at any time,Scrum,Intermediate
+cross-functional team,A team with all skills needed to deliver a complete product increment independently,Scrum,Beginner
+self-organizing team,A team that determines how to accomplish its work without requiring external direction,Scrum,Intermediate
+empirical process,A method of control based on transparency / inspection and adaptation rather than prediction,Scrum,Intermediate
+adaptation,Adjusting the process or product when inspection reveals unacceptable deviation from the goal,Scrum,Intermediate
+transparency,Making all aspects of the scrum process visible to those responsible for the outcome,Scrum,Beginner
+inspection,Regularly examining scrum artefacts and progress toward goals to detect undesirable variances,Scrum,Intermediate
+scrum values,The five values guiding scrum: commitment / focus / openness / respect and courage,Scrum,Beginner
+iteration,A repeated development cycle of fixed length producing a potentially shippable working increment,Scrum,Beginner
+cycle time,The time elapsed from when work on an item begins to when it is completed,Scrum,Intermediate
+lead time,The time elapsed from when a request is created to when it is fulfilled and delivered,Scrum,Intermediate
+work in progress,Tasks that have been started but not yet completed within a sprint or workflow,Scrum,Beginner
+impediment backlog,A separate list tracking all blockers and obstacles the scrum master must resolve,Scrum,Intermediate
+mob programming,A practice where the entire team works together on one task at one workstation at one time,Scrum,Advanced
+pair programming,Two developers working simultaneously on the same code using one machine,Scrum,Intermediate
+sustainable pace,Working at a rate the team can maintain indefinitely without burnout or quality decline,Scrum,Beginner
+yesterday's weather,Using the previous sprint's velocity as the forecast for the next sprint,Scrum,Intermediate
+story mapping,A visual technique for organizing user stories around the sequence of the user's journey,Scrum,Intermediate
+minimum viable product,The simplest version of a product that delivers enough value to satisfy early users,Scrum,Beginner
+sprint zero,A preparatory sprint used to set up infrastructure and tooling before development begins,Scrum,Intermediate
+technical spike,A spike focused on resolving a technical uncertainty or creating a proof of concept,Scrum,Intermediate
+scope creep,The uncontrolled expansion of project scope without corresponding adjustment to timeline or resources,Scrum,Beginner
+gold plating,Adding unnecessary features or refinements beyond what the user story actually requires,Scrum,Intermediate
+product roadmap,A strategic plan showing how the product will evolve across future sprints and releases,Scrum,Intermediate
+value stream,The complete sequence of activities required to deliver value from idea to customer,Scrum,Intermediate
+cumulative flow diagram,A chart showing the number of items in each workflow stage over time,Scrum,Advanced
+swarming,Multiple team members collaborating simultaneously on a single high-priority item to finish it faster,Scrum,Intermediate
+WIP limit,A constraint on the maximum number of items allowed in a workflow stage at one time,Scrum,Intermediate
+kaizen,A philosophy of continuous small improvements applied to processes and team workflows,Scrum,Intermediate
+retrospective action,A concrete improvement task agreed upon during a retrospective with an assigned owner,Scrum,Beginner
+safety check,A quick anonymous survey at the start of a retrospective to gauge psychological safety,Scrum,Intermediate
+dot voting,A prioritisation technique where participants place sticker dots next to preferred options,Scrum,Beginner
+parking lot,A designated space to capture off-topic ideas or issues for later discussion outside the meeting,Scrum,Beginner
+swim lane,A horizontal band in a board used to categorise tasks by type or team owner,Scrum,Intermediate
+ice box,A backlog section for items that are deprioritised indefinitely with no current plan,Scrum,Advanced
+RICE score,A prioritisation framework scoring items on Reach / Impact / Confidence and Effort,Scrum,Advanced
+MoSCoW,A prioritisation technique categorising requirements as Must / Should / Could and Won't have,Scrum,Intermediate
+refinement session,A scheduled meeting where the team reviews and prepares upcoming backlog items for future sprints,Scrum,Beginner
+sprint health,An overall assessment of a sprint's progress at a given point in the sprint,Scrum,Beginner
+grooming,Informal term for backlog refinement: preparing backlog items for future sprints,Scrum,Beginner
+release burndown,A chart tracking remaining work in story points against a target release date,Scrum,Intermediate
+squad,A small autonomous cross-functional team aligned around a product or feature area,Scrum,Intermediate
+tribe,A collection of squads working in related areas of a product sharing a common mission,Scrum,Advanced
+chapter,A group of people across squads who share a specialty or skill (e.g. all front-end developers),Scrum,Advanced
+guild,A community of interest across tribes sharing knowledge on a particular topic or practice,Scrum,Advanced
+servant leadership,A leadership style focused on supporting and empowering the team rather than directing them,Scrum,Intermediate
+facilitation,The practice of guiding a group through a structured process to reach a shared goal,Scrum,Intermediate
+timeboxed meeting,A meeting with a fixed maximum duration enforced by the facilitator,Scrum,Beginner
+team charter,A document defining the team's purpose / values / working agreements and shared goals,Scrum,Intermediate
+working agreement,A set of team norms and expectations defined collaboratively by all team members,Scrum,Beginner
+team norm,An agreed-upon rule of behaviour that guides how the team works together,Scrum,Beginner
+estimation accuracy,How closely the team's story point estimates match the actual effort required,Scrum,Intermediate
+velocity deviation,The variance between predicted and actual velocity in a sprint over multiple sprints,Scrum,Advanced
+now next later,A lightweight roadmap format showing prioritised work in three time horizons,Scrum,Intermediate
+risk board,A visual tool tracking identified risks and their mitigation actions across the team,Scrum,Intermediate
+done done,A colloquial term meaning a deliverable that fully meets all acceptance criteria and definition of done,Scrum,Intermediate
+backlog prioritization,The ongoing process of ordering backlog items by business value and strategic importance,Scrum,Beginner
+sprint demo,An informal term for the sprint review where the team showcases completed work,Scrum,Beginner
+hardening sprint,A sprint focused on bug fixes and technical debt rather than delivering new features,Scrum,Advanced
+team velocity trend,The pattern of velocity changes across multiple sprints indicating team improvement or decline,Scrum,Advanced
+niko niko calendar,A happiness tracking chart where team members rate their daily mood,Scrum,Advanced
+flow efficiency,The ratio of active work time to total elapsed time for a work item,Scrum,Advanced
+delivery cadence,The regular rhythm at which a team releases working software to users,Scrum,Intermediate
+increment review,Stakeholder inspection of a potentially shippable product increment at the sprint boundary,Scrum,Intermediate
+sprint planning capacity,The portion of team capacity reserved for planning and ceremony overhead in a sprint,Scrum,Intermediate
+agile manifesto,A foundational document stating four values and twelve principles guiding agile software development,Agile,Beginner
+agile principle,One of twelve guidelines from the Agile Manifesto describing how to build software effectively,Agile,Beginner
+continuous delivery,The practice of keeping software in a releasable state at all times through automated pipelines,Agile,Intermediate
+continuous integration,The practice of merging all developer code changes into a shared branch multiple times per day,Agile,Intermediate
+test-driven development,Writing automated tests before writing the production code they are meant to validate,Agile,Intermediate
+refactoring,Restructuring existing code to improve its design without changing its external behaviour,Agile,Intermediate
+collective code ownership,A practice where any team member can read and modify any part of the codebase,Agile,Intermediate
+coding standard,An agreed set of rules for how code should be written and formatted in a project,Agile,Beginner
+working software,The primary measure of agile progress: software that functions correctly in the hands of users,Agile,Beginner
+customer collaboration,Prioritising ongoing engagement with the customer over rigid contract negotiation,Agile,Beginner
+responding to change,Adapting plans and priorities based on feedback rather than following a fixed upfront plan,Agile,Beginner
+individuals and interactions,The agile value of prioritising people and communication over processes and tools,Agile,Beginner
+face-to-face communication,Direct verbal interaction considered the most effective form of information transfer in a team,Agile,Beginner
+co-located team,A team whose members work in the same physical location,Agile,Beginner
+distributed team,A team whose members are spread across different locations or time zones,Agile,Beginner
+feature flag,A toggle mechanism allowing features to be enabled or disabled without deploying new code,Agile,Intermediate
+trunk-based development,A branching strategy where all developers commit frequently to a single main branch,Agile,Intermediate
+feature branch,A short-lived code branch dedicated to developing a single feature before merging,Agile,Beginner
+feedback loop,A cycle where output from one process is fed back as input to improve the next iteration,Agile,Beginner
+iterative development,A process of building software in repeated cycles of planning / building and reviewing,Agile,Beginner
+incremental delivery,Releasing software in small functional pieces rather than waiting to deliver everything at once,Agile,Beginner
+vertical slice,A thin end-to-end implementation of a feature spanning all technical layers of the system,Agile,Intermediate
+horizontal slice,Splitting work by technical layer (e.g. all UI first then all backend logic),Agile,Intermediate
+technical excellence,The commitment to applying best engineering practices to keep the codebase clean and adaptable,Agile,Intermediate
+simplicity,The art of maximizing work not done: building only what is necessary to satisfy the requirement,Agile,Beginner
+emergent design,Allowing architecture and design to evolve gradually based on working software rather than upfront plans,Agile,Advanced
+evolutionary architecture,A system architecture that supports guided incremental change across multiple technical dimensions,Agile,Advanced
+continuous improvement,The ongoing effort to enhance team processes / tools and practices through regular reflection,Agile,Beginner
+inspect and adapt,A fundamental agile cycle of examining the current state and making targeted adjustments,Agile,Beginner
+fail fast,A philosophy of quickly exposing problems early in development so they can be corrected at low cost,Agile,Intermediate
+user acceptance testing,Validation testing performed by the end user to confirm a feature meets their requirements,Agile,Intermediate
+regression testing,Testing to verify that previously working functionality has not been broken by recent changes,Agile,Intermediate
+exploratory testing,Unscripted testing where the tester simultaneously designs and executes tests based on observation,Agile,Intermediate
+test automation,Using software tools to run tests automatically and report pass or fail results,Agile,Intermediate
+behaviour-driven development,A development approach where acceptance criteria are written as human-readable scenarios,Agile,Intermediate
+given when then,The structured format used in BDD scenarios: precondition / action and expected outcome,Agile,Intermediate
+persona,A fictional character representing a specific type of user used to guide design decisions,Agile,Intermediate
+outcome over output,Measuring success by the value delivered to users rather than the number of features shipped,Agile,Intermediate
+hypothesis,A testable prediction about how a change to the product will affect user behaviour,Agile,Intermediate
+A/B testing,Comparing two versions of a feature with real users to determine which performs better,Agile,Intermediate
+validated learning,Demonstrating progress through evidence gained from real user feedback and measurement,Agile,Intermediate
+build measure learn,The lean startup loop of building a feature / measuring its impact and learning from results,Agile,Intermediate
+pivot,A structured change in product or strategy direction based on evidence gathered from testing,Agile,Intermediate
+lean thinking,A set of principles focused on eliminating waste and maximizing value delivered to the customer,Agile,Intermediate
+waste,Any activity that consumes resources but does not add direct value to the customer or product,Agile,Intermediate
+overproduction,Building more features or code than is immediately needed creating unnecessary inventory,Agile,Intermediate
+handoff,Passing work from one person or team to another which often introduces delays and loss of information,Agile,Intermediate
+context switching,Shifting attention between multiple unrelated tasks which reduces individual productivity,Agile,Beginner
+code smell,A surface indication in code that usually corresponds to a deeper design problem requiring attention,Agile,Intermediate
+clean code,Code that is easy to read / understand and maintain by any developer on the team,Agile,Intermediate
+SOLID principles,Five object-oriented design principles promoting maintainable and scalable software code,Agile,Advanced
+DRY principle,Don't Repeat Yourself: avoid duplication of logic by abstracting shared code into reusable components,Agile,Intermediate
+YAGNI,You Aren't Gonna Need It: don't add functionality unless it is necessary right now,Agile,Intermediate
+KISS principle,Keep It Simple: prefer simple solutions over unnecessarily complex ones whenever possible,Agile,Intermediate
+separation of concerns,The design principle of dividing a program into sections each addressing a separate responsibility,Agile,Intermediate
+dependency injection,A pattern where objects receive their dependencies from an external source rather than creating them,Agile,Intermediate
+open closed principle,A class should be open for extension but closed for modification to avoid breaking existing code,Agile,Advanced
+Liskov substitution principle,Objects of a superclass should be replaceable with objects of its subclasses without breaking behaviour,Agile,Advanced
+interface segregation,Clients should not be forced to depend on interfaces they do not use,Agile,Advanced
+dependency inversion,High-level modules should depend on abstractions rather than on low-level implementation details,Agile,Advanced
+design pattern,A reusable solution to a commonly occurring software design problem proven in practice,Agile,Intermediate
+anti-pattern,A common response to a recurring problem that is ineffective and often counterproductive,Agile,Intermediate
+code review,A systematic examination of source code by peers to identify defects and improve code quality,Agile,Beginner
+pull request,A request to merge code changes from one branch into another for team review and approval,Agile,Beginner
+branch strategy,The policy governing how and when developers create / use and merge code branches,Agile,Intermediate
+merge conflict,A situation where two branches have made conflicting changes to the same part of a file,Agile,Intermediate
+cherry pick,Selecting and applying a specific commit from one branch onto another branch,Agile,Advanced
+rebase,Reapplying commits on top of another base commit to create a cleaner linear history,Agile,Advanced
+squash,Combining multiple commits into one before merging to keep the main branch history clean,Agile,Intermediate
+code freeze,A period when no new features or changes are introduced to stabilize a release candidate,Agile,Intermediate
+release candidate,A version of software with potential to be the final release if all testing passes,Agile,Intermediate
+hotfix,An urgent patch applied directly to production to resolve a critical defect affecting users,Agile,Intermediate
+semantic versioning,A versioning scheme using MAJOR.MINOR.PATCH to communicate the nature of software changes,Agile,Intermediate
+changelog,A record of all notable changes made between software versions maintained in a file,Agile,Beginner
+feature freeze,A point in time when no new features are added so the team can focus on stabilization,Agile,Intermediate
+alpha release,An early unstable release for internal or very limited testing before beta phase,Agile,Beginner
+beta release,A pre-release version available to a wider audience for final testing before general availability,Agile,Beginner
+general availability,The point at which software is officially released to all users in production,Agile,Beginner
+velocity chart,A visual representation of story points completed per sprint over multiple sprints,Agile,Beginner
+capacity planning,Determining how much work a team can take on in a sprint based on member availability,Agile,Intermediate
+planning horizon,The future timeframe within which planning is considered meaningful and reliable,Agile,Intermediate
+agile coach,A practitioner who guides teams and organisations in adopting agile principles and practices,Agile,Intermediate
+retrospective action tracking,The practice of recording and following up on improvement actions agreed in retrospectives,Agile,Intermediate
+job to be done,A framework describing the underlying task a user is trying to accomplish with a product,Agile,Advanced
+product hypothesis,A specific assumption about the product that can be validated or invalidated through experimentation,Agile,Advanced
+iteration review,A meeting at the end of an iteration to demonstrate completed work and gather stakeholder feedback,Agile,Beginner
+definition of value,A shared understanding of what constitutes meaningful business value for the product team,Agile,Intermediate
+flow,The smooth continuous movement of work items through the development process without blockage,Agile,Intermediate
+throughput variability,The natural fluctuation in how many items a team delivers from one period to the next,Agile,Advanced
+acceptance test,A formal test verifying that a user story meets its agreed acceptance criteria completely,Agile,Intermediate
+walking skeleton,A minimal end-to-end implementation of a system proving the architecture and delivery pipeline work,Agile,Advanced
+technical debt interest,The ongoing cost paid in slower development caused by existing unresolved technical debt,Agile,Advanced
+broken window theory,The idea that small technical issues left unresolved signal that further degradation is acceptable,Agile,Advanced
+kata,A small practice exercise used to develop a specific programming skill through deliberate repetition,Agile,Advanced
+continuous deployment,Automatically releasing every code change that passes automated tests directly to production,DevOps,Intermediate
+build automation,Using tools to automatically compile / test and package software on each code change,DevOps,Beginner
+version control,A system that tracks changes to files over time and allows reverting to previous states,DevOps,Beginner
+source control,Synonym for version control: managing code changes in a shared repository,DevOps,Beginner
+git,A distributed version control system tracking changes in source code across a team,DevOps,Beginner
+commit,A snapshot of changes saved to a version control repository with a descriptive message,DevOps,Beginner
+push,Sending local commits to a remote repository so teammates can access the changes,DevOps,Beginner
+pull,Fetching and integrating changes from a remote repository into the local branch,DevOps,Beginner
+branch,An independent line of development within a version control repository,DevOps,Beginner
+merge,Combining changes from one branch into another to unify development work,DevOps,Beginner
+tag,A named pointer to a specific commit used to mark release versions in the repository,DevOps,Beginner
+repository,A storage location containing code and its full history of changes over time,DevOps,Beginner
+clone,Creating a local copy of a remote repository including all its history,DevOps,Beginner
+fork,A personal copy of a repository used to propose changes without affecting the original,DevOps,Beginner
+Dockerfile,A script containing instructions to build a Docker container image step by step,DevOps,Intermediate
+container image,A lightweight portable package containing application code and all its runtime dependencies,DevOps,Beginner
+container registry,A service for storing and distributing container images across teams and environments,DevOps,Intermediate
+base image,The starting image upon which a custom container image is built using a Dockerfile,DevOps,Intermediate
+layer,An immutable filesystem change stacked with other layers to form a complete container image,DevOps,Advanced
+Docker Compose,A tool for defining and running multi-container Docker applications from a single YAML file,DevOps,Intermediate
+build stage,A step within a CI/CD pipeline that compiles and packages the application into an artifact,DevOps,Beginner
+test stage,A step within a CI/CD pipeline that runs automated tests against the built artifact,DevOps,Beginner
+deploy stage,A step within a CI/CD pipeline that releases the artifact to a target environment,DevOps,Beginner
+environment,A distinct configuration of infrastructure for running software such as dev / staging or production,DevOps,Beginner
+staging environment,A pre-production environment that closely mirrors production for final integration testing,DevOps,Intermediate
+production environment,The live environment where end users interact with the running software,DevOps,Beginner
+development environment,A local or shared workspace used by developers to write and test code,DevOps,Beginner
+blue-green deployment,A release strategy maintaining two identical production environments to enable zero-downtime switching,DevOps,Intermediate
+rolling deployment,A release strategy that incrementally replaces old instances with new ones one at a time,DevOps,Intermediate
+feature toggle,A configuration switch that enables or disables a feature without deploying new code,DevOps,Intermediate
+dark launch,Releasing a feature to production without exposing it to users to test system behaviour,DevOps,Advanced
+smoke test,A quick set of tests verifying that the most critical functions of a deployment work correctly,DevOps,Intermediate
+health check,An automated endpoint or script that verifies a service is running correctly,DevOps,Beginner
+uptime,The percentage of time a system is operational and fully available to users,DevOps,Beginner
+downtime,A period during which a system is unavailable to users due to failure or maintenance,DevOps,Beginner
+SLA,Service Level Agreement: a contract defining the expected level of service availability and performance,DevOps,Intermediate
+SLO,Service Level Objective: a specific measurable target for a service metric such as uptime percentage,DevOps,Intermediate
+SLI,Service Level Indicator: a metric used to measure whether a service level objective is being met,DevOps,Intermediate
+error budget,The allowable amount of downtime or errors before a service level objective is violated,DevOps,Advanced
+on-call rotation,A schedule of engineers responsible for responding to production incidents after business hours,DevOps,Intermediate
+incident,An unplanned interruption or degradation of a service running in production,DevOps,Beginner
+incident response,The process of detecting / triaging / resolving and learning from production incidents,DevOps,Intermediate
+post-mortem,A written analysis of an incident documenting what happened / why and how to prevent recurrence,DevOps,Intermediate
+blameless post-mortem,A post-mortem focused on finding systemic improvements rather than assigning individual fault,DevOps,Intermediate
+root cause analysis,A method for identifying the fundamental reason an incident or defect occurred,DevOps,Intermediate
+mean time to recovery,The average time required to restore a service to full operation after a failure occurs,DevOps,Intermediate
+mean time between failures,The average time between consecutive failures of a running service,DevOps,Intermediate
+observability,The ability to understand the internal state of a system by examining its external outputs,DevOps,Intermediate
+monitoring,Continuously collecting and analysing metrics to detect issues in a running production system,DevOps,Beginner
+alerting,Automatically notifying on-call engineers when a metric crosses a defined threshold,DevOps,Intermediate
+logging,Recording discrete timestamped events from a system for debugging and audit purposes,DevOps,Beginner
+log aggregation,Collecting logs from multiple services into a central system for unified search and analysis,DevOps,Intermediate
+distributed tracing,Tracking the path of a single request as it moves through multiple microservices,DevOps,Advanced
+metric,A numerical measurement of system behaviour collected at regular intervals over time,DevOps,Beginner
+dashboard,A visual display of key metrics providing an at-a-glance overview of system health,DevOps,Beginner
+Prometheus,An open-source monitoring system and time-series database widely used in cloud-native environments,DevOps,Intermediate
+Grafana,An open-source analytics and visualisation platform commonly paired with Prometheus for dashboards,DevOps,Intermediate
+ELK stack,Elasticsearch plus Logstash plus Kibana: a popular log management and analysis platform,DevOps,Intermediate
+OpenTelemetry,A vendor-neutral open standard for collecting distributed traces / metrics and logs,DevOps,Advanced
+chaos engineering,The practice of deliberately introducing failures to test a system's resilience in production,DevOps,Advanced
+game day,A scheduled event where teams practice incident response procedures in a simulated failure scenario,DevOps,Advanced
+disaster recovery,A set of procedures to restore systems and data after a catastrophic failure event,DevOps,Intermediate
+backup,A copy of data stored separately to allow restoration after data loss or corruption,DevOps,Beginner
+restore,The process of recovering data or a system from a backup after a failure,DevOps,Beginner
+failover,Automatically switching to a redundant system when the primary system fails or becomes unavailable,DevOps,Intermediate
+high availability,A design approach ensuring a system remains operational and accessible despite component failures,DevOps,Intermediate
+redundancy,Duplicating critical system components to eliminate single points of failure,DevOps,Intermediate
+load balancer,A system that distributes incoming traffic across multiple backend instances to prevent overload,DevOps,Intermediate
+auto-scaling,Automatically adding or removing instances of a service based on current demand or metrics,DevOps,Intermediate
+horizontal scaling,Adding more instances of a service to distribute load rather than upgrading a single instance,DevOps,Intermediate
+vertical scaling,Increasing the CPU or memory resources of a single instance to handle increased load,DevOps,Intermediate
+infrastructure drift,The divergence between the actual infrastructure state and the desired state defined in code,DevOps,Advanced
+idempotent,An operation that produces the same result regardless of how many times it is applied,DevOps,Advanced
+immutable infrastructure,A practice of replacing rather than modifying servers to ensure every deployment is consistent,DevOps,Advanced
+configuration management,The process of systematically managing and maintaining system configurations across environments,DevOps,Intermediate
+Ansible,An open-source automation tool for configuration management and application deployment via YAML playbooks,DevOps,Intermediate
+Terraform,An open-source infrastructure as code tool for provisioning cloud resources declaratively,DevOps,Intermediate
+GitOps,A practice using Git as the single source of truth for infrastructure and deployment configuration,DevOps,Advanced
+ArgoCD,A declarative GitOps continuous delivery tool that syncs Kubernetes deployments with Git repositories,DevOps,Advanced
+Helm,A package manager for Kubernetes that simplifies deploying and managing complex applications,DevOps,Intermediate
+Helm chart,A collection of YAML templates defining a Kubernetes application's complete deployment configuration,DevOps,Intermediate
+namespace,A logical partition within a Kubernetes cluster used to isolate resources between teams or apps,DevOps,Intermediate
+secret,A Kubernetes object used to store sensitive information such as passwords and API keys securely,DevOps,Intermediate
+ConfigMap,A Kubernetes object for storing non-sensitive configuration data as key-value pairs,DevOps,Intermediate
+ingress,A Kubernetes resource managing external HTTP and HTTPS access to services within a cluster,DevOps,Intermediate
+RBAC,Role-Based Access Control: restricting system access based on the roles assigned to each user,DevOps,Intermediate
+shift left,Moving testing and security practices earlier in the development lifecycle to catch issues sooner,DevOps,Intermediate
+DevSecOps,Integrating security practices and tooling into the DevOps workflow at every stage,DevOps,Intermediate
+SAST,Static Application Security Testing: analyzing source code for vulnerabilities without executing it,DevOps,Intermediate
+DAST,Dynamic Application Security Testing: testing a running application for security vulnerabilities,DevOps,Intermediate
+dependency scanning,Automatically checking third-party libraries for known security vulnerabilities,DevOps,Intermediate
+container scanning,Analyzing container images for known vulnerabilities before deploying them to any environment,DevOps,Intermediate
+supply chain security,Protecting the software delivery pipeline from tampering or compromise at any stage,DevOps,Advanced
+SBOM,Software Bill of Materials: a complete list of all components and dependencies in a software product,DevOps,Advanced
+zero trust,A security model requiring verification for every access request regardless of network location,DevOps,Advanced
+secret management,Securely storing / distributing and rotating sensitive credentials used by services and pipelines,DevOps,Intermediate
+least privilege,Granting users and services only the minimum permissions required for their specific function,DevOps,Intermediate
+audit log,A chronological record of all access and change events in a system for security and compliance,DevOps,Intermediate
+CVE,Common Vulnerabilities and Exposures: a public list of known cybersecurity vulnerabilities and their severities,DevOps,Intermediate
+patch management,The process of distributing and applying software updates to fix known vulnerabilities,DevOps,Intermediate
+golden image,A pre-configured and tested system image used as the base for deploying all new instances,DevOps,Advanced
+artifact repository,A storage system for build artifacts such as binaries / Docker images and package libraries,DevOps,Intermediate
+package manager,A tool that automates the installation / upgrading and management of software packages,DevOps,Beginner
+lockfile,A file recording the exact versions of all dependencies to ensure reproducible and consistent builds,DevOps,Intermediate
+reproducible build,A build process that always produces identical byte-for-byte output given the same source input,DevOps,Advanced
+build cache,Stored results from previous build steps reused to speed up subsequent pipeline runs significantly,DevOps,Intermediate
+flaky test,A test that produces inconsistent pass or fail results without any corresponding code changes,DevOps,Intermediate
+test coverage,The percentage of production code lines executed by the automated test suite,DevOps,Intermediate
+pipeline as code,Defining CI/CD pipelines in source-controlled YAML files alongside application code in the repo,DevOps,Intermediate
+runner,An agent that executes pipeline jobs in a CI/CD system such as GitHub Actions or Azure Pipelines,DevOps,Intermediate
+matrix build,A CI strategy running the same job across multiple combinations of parameters simultaneously,DevOps,Advanced
+artifact promotion,Moving a build artifact through successive environments from dev through staging to production,DevOps,Intermediate
+release gate,An automated or manual checkpoint that must be passed before a deployment proceeds to the next stage,DevOps,Intermediate
+approval workflow,A process requiring one or more human approvals before a deployment or change is applied,DevOps,Intermediate
+change management,The formal process of requesting / reviewing / approving and implementing changes to a production system,DevOps,Intermediate
+rollback plan,A documented procedure for reverting a deployment if it causes unexpected problems in production,DevOps,Intermediate
+traffic shifting,Gradually redirecting user requests from an old version of a service to a newly deployed version,DevOps,Advanced
+deployment frequency,How often code is successfully deployed to production: a key DORA metric for engineering performance,DevOps,Intermediate
+canary deployment,Releasing new code to a small percentage of users before rolling out to the full user base,DevOps,Advanced
+feature branch workflow,A development strategy where each feature is built on a dedicated short-lived branch,DevOps,Intermediate
+infrastructure testing,Automated testing of infrastructure code to verify it behaves as expected before deployment,DevOps,Advanced
+chaos monkey,A tool that randomly terminates instances in production to test system resilience,DevOps,Advanced
+runbook,A step-by-step operational guide for executing common infrastructure tasks or incident responses,DevOps,Intermediate
+self-healing system,A system that automatically detects and recovers from failures without human intervention,DevOps,Advanced
+observability platform,An integrated toolset providing unified visibility into logs / metrics and traces across services,DevOps,Advanced
+golden signal,One of the four key observability metrics: latency / traffic / errors and saturation,DevOps,Advanced
+latency,The time taken for a system to respond to a request measured in milliseconds,DevOps,Beginner
+error rate,The percentage of requests that result in errors over a given time period,DevOps,Intermediate
+saturation,The degree to which a system resource (CPU / memory / disk) is being fully utilized,DevOps,Intermediate
+deployment window,A planned time period during which deployments to production are permitted,DevOps,Intermediate
+maintenance window,A scheduled period during which system maintenance that may cause disruption is performed,DevOps,Intermediate
+hotfix pipeline,A fast-track CI/CD pipeline designed for quickly deploying critical production fixes,DevOps,Advanced
+integration environment,A shared environment where code from multiple teams is integrated and tested together,DevOps,Intermediate
+smoke test suite,A collection of fast critical tests run immediately after deployment to verify basic functionality,DevOps,Intermediate
+pipeline trigger,An event or condition that automatically initiates a CI/CD pipeline run,DevOps,Beginner
+secret rotation,Automatically updating credentials and secrets at regular intervals to limit exposure risk,DevOps,Advanced
+environment parity,Ensuring development / staging and production environments are configured as similarly as possible,DevOps,Advanced
+cluster,A set of nodes that run containerized applications managed by Kubernetes,Kubernetes,Beginner
+node,A worker machine in a Kubernetes cluster that runs pods,Kubernetes,Beginner
+control plane,The set of components that manage the cluster state and schedule workloads,Kubernetes,Intermediate
+kubelet,An agent running on each node that ensures containers are running in pods as specified,Kubernetes,Intermediate
+kube-proxy,A network proxy running on each node implementing Kubernetes service networking rules,Kubernetes,Advanced
+etcd,A distributed key-value store used as the backing store for all Kubernetes cluster data,Kubernetes,Advanced
+API server,The Kubernetes control plane component that exposes the Kubernetes REST API,Kubernetes,Intermediate
+scheduler,The Kubernetes component that assigns pods to nodes based on resource requirements and constraints,Kubernetes,Intermediate
+controller manager,A control plane component running controllers that regulate the desired state of the cluster,Kubernetes,Advanced
+Deployment,A Kubernetes object that manages a set of identical pods ensuring the desired count is always running,Kubernetes,Beginner
+ReplicaSet,A Kubernetes object that maintains a stable set of replica pods running at any given time,Kubernetes,Intermediate
+StatefulSet,A Kubernetes workload for managing stateful applications with stable network identities and persistent storage,Kubernetes,Advanced
+DaemonSet,A Kubernetes object ensuring a copy of a pod runs on all or selected nodes in the cluster,Kubernetes,Advanced
+Job,A Kubernetes object that creates one or more pods and ensures they run to successful completion,Kubernetes,Intermediate
+CronJob,A Kubernetes object that runs Jobs on a scheduled time basis similar to a cron expression,Kubernetes,Intermediate
+Service,A Kubernetes object providing a stable network endpoint for accessing a set of pods,Kubernetes,Beginner
+ClusterIP,The default Kubernetes service type making a service accessible only within the cluster,Kubernetes,Intermediate
+NodePort,A Kubernetes service type exposing a service on a static port on each node's external IP,Kubernetes,Intermediate
+LoadBalancer,A Kubernetes service type that provisions an external cloud load balancer for a service,Kubernetes,Intermediate
+PersistentVolume,A cluster-wide storage resource provisioned independently of any individual pod lifecycle,Kubernetes,Intermediate
+PersistentVolumeClaim,A request by a pod for a specific amount and type of persistent storage,Kubernetes,Intermediate
+StorageClass,A Kubernetes object describing the type of storage and the provisioner for dynamic allocation,Kubernetes,Advanced
+resource request,The minimum CPU or memory a container needs used by the scheduler for pod placement,Kubernetes,Intermediate
+resource limit,The maximum CPU or memory a container is allowed to consume before being throttled or restarted,Kubernetes,Intermediate
+liveness probe,A periodic check that determines whether a container is alive triggering a restart if it fails,Kubernetes,Intermediate
+readiness probe,A periodic check that determines whether a container is ready to accept incoming traffic,Kubernetes,Intermediate
+startup probe,A check determining when a container application has fully started preventing premature liveness checks,Kubernetes,Advanced
+HPA,Horizontal Pod Autoscaler: a Kubernetes object that automatically scales pod count based on metrics,Kubernetes,Advanced
+VPA,Vertical Pod Autoscaler: a tool that automatically adjusts pod resource requests based on historical usage,Kubernetes,Advanced
+node affinity,Rules that influence which nodes pods are scheduled on based on node labels,Kubernetes,Advanced
+pod affinity,Rules influencing pod placement based on the labels of already-running pods on a node,Kubernetes,Advanced
+taint,A property on a node that prevents pods without a matching toleration from being scheduled there,Kubernetes,Advanced
+toleration,A pod setting allowing it to be scheduled on nodes with matching taints,Kubernetes,Advanced
+label,A key-value pair attached to Kubernetes objects used for identification and selection by controllers,Kubernetes,Beginner
+annotation,Non-identifying key-value metadata attached to Kubernetes objects for tooling and documentation,Kubernetes,Intermediate
+selector,A query mechanism used to identify a set of Kubernetes objects based on their labels,Kubernetes,Intermediate
+init container,A container that runs to completion before the main application containers start in a pod,Kubernetes,Advanced
+sidecar container,A container running alongside the main container in a pod sharing the same network and storage,Kubernetes,Intermediate
+multi-container pod,A pod running multiple cooperating containers that share network interfaces and volumes,Kubernetes,Advanced
+PodDisruptionBudget,A policy limiting the number of pods that can be simultaneously unavailable during voluntary disruptions,Kubernetes,Advanced
+rolling update,A Kubernetes deployment strategy that gradually replaces pods with new versions one at a time,Kubernetes,Intermediate
+recreate strategy,A deployment strategy that terminates all existing pods before creating new replacement pods,Kubernetes,Intermediate
+ImagePullSecret,A Kubernetes secret containing credentials for pulling images from a private container registry,Kubernetes,Intermediate
+CoreDNS,The default DNS server in Kubernetes used for service discovery within the cluster,Kubernetes,Advanced
+CNI,Container Network Interface: a plugin standard defining how networking is implemented in Kubernetes clusters,Kubernetes,Advanced
+CSI,Container Storage Interface: a standard for exposing block and file storage systems to container orchestrators,Kubernetes,Advanced
+containerd,A lightweight container runtime used as the default runtime in modern Kubernetes clusters,Kubernetes,Advanced
+CRD,Custom Resource Definition: an extension to the Kubernetes API allowing custom resource types to be defined,Kubernetes,Advanced
+operator,A Kubernetes extension encoding operational knowledge for managing a specific application automatically,Kubernetes,Advanced
+controller,A control loop that watches cluster state and works to bring it to the declared desired state,Kubernetes,Advanced
+reconciliation loop,The continuous process a Kubernetes controller uses to align the actual state with desired state,Kubernetes,Advanced
+desired state,The target configuration declared in Kubernetes manifests that controllers continuously work to achieve,Kubernetes,Intermediate
+manifest,A YAML or JSON file declaring the desired state of one or more Kubernetes resources,Kubernetes,Beginner
+kubectl,The command-line tool for interacting with and managing Kubernetes cluster resources,Kubernetes,Beginner
+kubeconfig,A file storing cluster connection settings and user credentials used by kubectl,Kubernetes,Intermediate
+context,A named set of access parameters including cluster / user and namespace stored in a kubeconfig file,Kubernetes,Intermediate
+ResourceQuota,A Kubernetes object limiting the total resources consumed within a namespace,Kubernetes,Advanced
+LimitRange,A Kubernetes policy setting default and maximum resource constraints for objects in a namespace,Kubernetes,Advanced
+NetworkPolicy,Rules defining which pods can communicate with each other and with external services,Kubernetes,Advanced
+RBAC role,A set of permissions to perform actions on specific Kubernetes resources within a namespace,Kubernetes,Intermediate
+RoleBinding,A Kubernetes object granting a role's permissions to a specific user / group or service account,Kubernetes,Intermediate
+ClusterRole,A non-namespaced RBAC role applying permissions across the entire Kubernetes cluster,Kubernetes,Advanced
+ServiceAccount,A non-human identity used by pods and services to interact with the Kubernetes API,Kubernetes,Intermediate
+node selector,A pod field constraining scheduling to nodes with specific labels,Kubernetes,Intermediate
+port forwarding,A kubectl command tunneling a local port to a port on a pod for local debugging,Kubernetes,Intermediate
+exec,A kubectl command for executing a shell command inside a running container,Kubernetes,Intermediate
+log streaming,Fetching real-time log output from a running container using kubectl logs command,Kubernetes,Beginner
+dry run,Simulating a kubectl operation to preview changes without actually applying them to the cluster,Kubernetes,Intermediate
+server-side apply,A Kubernetes feature allowing the API server to manage field ownership and merge configuration updates,Kubernetes,Advanced
+kustomize,A Kubernetes configuration management tool allowing overlay-based customization without templating,Kubernetes,Intermediate
+resource version,A Kubernetes field enabling optimistic concurrency control to prevent conflicting updates,Kubernetes,Advanced
+finalizer,A Kubernetes mechanism that delays deletion of an object until specific cleanup conditions are met,Kubernetes,Advanced
+owner reference,A metadata field linking a dependent Kubernetes object to its owning resource for garbage collection,Kubernetes,Advanced
+garbage collection,The Kubernetes process that automatically deletes objects no longer referenced by their owners,Kubernetes,Advanced
+pod eviction,Removing a running pod from a node due to resource pressure or planned node maintenance,Kubernetes,Advanced
+node drain,Safely evacuating all pods from a node before performing maintenance or decommissioning,Kubernetes,Advanced
+cluster upgrade,The process of updating the Kubernetes control plane and nodes to a newer version,Kubernetes,Advanced
+multi-cluster,An architecture where applications are deployed across multiple independent Kubernetes clusters,Kubernetes,Advanced
+federation,A mechanism for managing and synchronizing resources across multiple Kubernetes clusters,Kubernetes,Advanced
+microservice,A small independently deployable service focused on a single well-defined business capability,CloudNative,Beginner
+monolith,A single deployable unit containing all application functionality tightly coupled together,CloudNative,Beginner
+strangler fig pattern,Incrementally replacing a monolith by building new functionality as microservices around it,CloudNative,Advanced
+API gateway,A server acting as the single entry point for clients routing requests to appropriate backend services,CloudNative,Intermediate
+circuit breaker,A pattern stopping requests to a failing downstream service allowing it time to recover,CloudNative,Intermediate
+bulkhead,A pattern isolating system components so a failure in one does not cascade to others,CloudNative,Advanced
+retry pattern,Automatically re-sending a failed request after a delay to handle transient failures,CloudNative,Intermediate
+timeout,A maximum wait period after which an unresponsive operation is abandoned and an error returned,CloudNative,Beginner
+idempotency key,A unique identifier sent with a request ensuring that repeating it has no additional effect,CloudNative,Advanced
+event-driven architecture,A design where loosely coupled components communicate asynchronously by producing and consuming events,CloudNative,Intermediate
+message queue,A buffer that stores messages between producer and consumer enabling asynchronous processing,CloudNative,Intermediate
+message broker,A middleware service that routes messages between producers and consumers reliably,CloudNative,Intermediate
+Apache Kafka,A distributed event streaming platform used for high-throughput durable message passing between services,CloudNative,Advanced
+RabbitMQ,An open-source message broker implementing AMQP for reliable message delivery between services,CloudNative,Intermediate
+event sourcing,Persisting system state as an ordered sequence of events rather than storing only the current value,CloudNative,Advanced
+CQRS,Command Query Responsibility Segregation: separating read and write operations into distinct models,CloudNative,Advanced
+saga pattern,A sequence of local transactions coordinated across microservices for distributed business consistency,CloudNative,Advanced
+outbox pattern,Writing events to a local outbox table in the same transaction as business data for reliable publishing,CloudNative,Advanced
+eventual consistency,A model where all replicas eventually converge to the same state given no new incoming updates,CloudNative,Advanced
+distributed transaction,A transaction spanning multiple services or databases that must all succeed or all be rolled back,CloudNative,Advanced
+service discovery,The mechanism by which services dynamically locate and connect to each other in a cluster,CloudNative,Intermediate
+Envoy,A high-performance open-source proxy designed for cloud-native service-to-service communication,CloudNative,Advanced
+Istio,An open-source service mesh providing traffic management / mutual TLS security and observability,CloudNative,Advanced
+Linkerd,A lightweight service mesh focused on simplicity and minimal latency overhead for Kubernetes,CloudNative,Advanced
+rate limiting,Controlling the maximum rate of incoming requests a service accepts to prevent overload,CloudNative,Intermediate
+throttling,Temporarily slowing or rejecting traffic to maintain service stability under high load conditions,CloudNative,Intermediate
+backpressure,A feedback mechanism signalling producers to slow down when consumers cannot keep up with demand,CloudNative,Advanced
+fan-out,Sending a single request or message to multiple downstream services simultaneously,CloudNative,Intermediate
+fan-in,Aggregating responses from multiple parallel calls into a single consolidated result,CloudNative,Intermediate
+reactive programming,An asynchronous programming model based on data streams and propagation of changes,CloudNative,Advanced
+non-blocking I/O,An I/O model allowing a thread to continue processing other work while waiting for a response,CloudNative,Advanced
+gRPC,A high-performance remote procedure call framework using HTTP/2 and Protocol Buffers,CloudNative,Intermediate
+REST,Representational State Transfer: an architectural style for building stateless scalable HTTP APIs,CloudNative,Beginner
+GraphQL,A query language for APIs that allows clients to request exactly the data they need in one call,CloudNative,Intermediate
+Protocol Buffers,A language-neutral binary serialization format used by gRPC for efficient data exchange,CloudNative,Intermediate
+OpenAPI,A specification for describing RESTful APIs in a machine-readable YAML or JSON document,CloudNative,Intermediate
+Swagger,A toolset for designing / building and documenting REST APIs based on the OpenAPI specification,CloudNative,Intermediate
+API versioning,Managing changes to an API while maintaining backward compatibility for existing consumers,CloudNative,Intermediate
+backward compatibility,Ensuring new versions of software or an API work correctly with older clients and data formats,CloudNative,Intermediate
+breaking change,A modification to an API or contract that is incompatible with and breaks existing consumers,CloudNative,Intermediate
+server-sent events,A technology where the server pushes a continuous stream of events to connected browser clients,CloudNative,Advanced
+WebSocket,A full-duplex communication protocol over a single TCP connection used for real-time applications,CloudNative,Intermediate
+pub/sub,Publish/Subscribe: a messaging pattern where publishers send events to topics consumed by multiple subscribers,CloudNative,Intermediate
+consumer group,A set of consumers that jointly read from a shared message topic distributing the workload,CloudNative,Advanced
+dead letter queue,A queue receiving messages that could not be successfully processed after multiple retry attempts,CloudNative,Intermediate
+stateless service,A service that does not retain client session state between individual requests,CloudNative,Beginner
+stateful service,A service that maintains persistent session or data state across multiple client interactions,CloudNative,Intermediate
+sidecar proxy,A proxy container deployed alongside the application container in the same Kubernetes pod,CloudNative,Advanced
+mTLS,Mutual TLS: both client and server authenticate each other using certificates for secure communication,CloudNative,Advanced
+traffic mirroring,Copying live production traffic to a secondary service for testing without affecting real users,CloudNative,Advanced
+load shedding,Deliberately dropping excess incoming requests to protect a service from becoming completely overloaded,CloudNative,Advanced
+cloud-native application,An application designed specifically to exploit cloud infrastructure's scalability and resilience,CloudNative,Beginner
+twelve-factor app,A methodology for building portable / scalable and maintainable software-as-a-service applications,CloudNative,Intermediate
+config externalisation,Storing all configuration outside the application code to support multiple deployment environments,CloudNative,Intermediate
+ephemeral process,A stateless short-lived process that starts quickly and can be stopped without data loss,CloudNative,Intermediate
+serverless,A cloud execution model where the provider manages all infrastructure and scales automatically per request,CloudNative,Intermediate
+FaaS,Function as a Service: running individual functions in response to events without managing any servers,CloudNative,Intermediate
+cold start,The latency experienced when a serverless function is invoked for the first time after being idle,CloudNative,Intermediate
+webhook,An HTTP callback triggered by an event that sends data to a pre-configured URL automatically,CloudNative,Intermediate
+SaaS,Software as a Service: delivering software applications over the internet on a subscription basis,CloudNative,Beginner
+PaaS,Platform as a Service: providing a cloud platform for building and deploying applications without infrastructure management,CloudNative,Beginner
+IaaS,Infrastructure as a Service: providing virtualized computing resources over the internet on demand,CloudNative,Beginner
+multi-tenancy,Serving multiple customers from a shared infrastructure while keeping their data completely isolated,CloudNative,Intermediate
+data residency,The requirement that data must be stored and processed only within a specific geographic region,CloudNative,Advanced
+geo-replication,Replicating data and services across multiple geographic regions for high availability and compliance,CloudNative,Advanced
+availability zone,A distinct data centre within a cloud region with independent power / cooling and networking,CloudNative,Intermediate
+CDN,Content Delivery Network: a distributed network of edge servers caching content close to end users,CloudNative,Intermediate
+edge computing,Processing data near its source rather than sending it to a centralised cloud data centre,CloudNative,Advanced
+service mesh,A dedicated infrastructure layer handling all service-to-service communication within a microservice system,CloudNative,Advanced
+mutual authentication,A security mechanism where both communicating parties verify each other's identity,CloudNative,Advanced
+contract-first design,Defining the API interface contract before implementing any service-side logic,CloudNative,Intermediate
+immutable deployment,Deploying services by replacing entire instances rather than modifying running ones in place,CloudNative,Advanced
+health endpoint,A dedicated API endpoint exposing the current operational status of a service for monitoring,CloudNative,Beginner
+graceful shutdown,The process of completing in-flight requests before stopping a service instance cleanly,CloudNative,Intermediate
+chaos testing,Deliberately injecting faults into a cloud-native system to validate its resilience and recovery behaviour,CloudNative,Advanced
+distributed cache,A caching layer shared across multiple service instances to reduce database load and latency,CloudNative,Intermediate
+cache invalidation,The process of removing or updating stale data in a cache when the underlying data changes,CloudNative,Advanced
+eventual availability,Ensuring a system can continue operating with degraded functionality during partial outages,CloudNative,Advanced
+service contract,A formal agreement on the API interface including request format / response structure and error codes,CloudNative,Intermediate
+API composition,Aggregating data from multiple microservices into a single response in a cloud-native API,CloudNative,Advanced
+Azure DevOps,Microsoft's integrated platform for planning / developing / testing and delivering software,AzureDevOps,Beginner
+Azure Boards,The Azure DevOps service for agile planning / tracking work items / sprints and backlogs,AzureDevOps,Beginner
+Azure Repos,The Azure DevOps service providing Git or TFVC source code repositories,AzureDevOps,Beginner
+Azure Pipelines,The Azure DevOps service for building and deploying applications via YAML or classic pipelines,AzureDevOps,Beginner
+Azure Test Plans,The Azure DevOps service for manual / exploratory and automated test management,AzureDevOps,Intermediate
+Azure Artifacts,The Azure DevOps service hosting package feeds for NuGet / npm and Maven packages,AzureDevOps,Intermediate
+work item,A trackable unit of work in Azure Boards such as an Epic / Feature / User Story or Task,AzureDevOps,Beginner
+work item type,The category of a work item (Epic / Feature / User Story / Task / Bug / Test Case),AzureDevOps,Beginner
+area path,A hierarchical field in Azure Boards used to categorize work items by team or product area,AzureDevOps,Intermediate
+iteration path,A hierarchical field representing a sprint or release cycle used for scheduling in Azure Boards,AzureDevOps,Intermediate
+team project,A container in Azure DevOps organizing related repositories / boards and pipelines,AzureDevOps,Beginner
+organization,The top-level container in Azure DevOps managing users / projects and billing settings,AzureDevOps,Beginner
+classic pipeline,A GUI-based pipeline definition in Azure Pipelines managed through the web interface,AzureDevOps,Beginner
+build pipeline,An Azure Pipelines configuration that compiles / tests and packages an application artifact,AzureDevOps,Beginner
+release pipeline,An Azure Pipelines configuration that deploys artifacts to one or more environments,AzureDevOps,Intermediate
+stage,A logical phase in an Azure Pipeline such as Build / Test / Staging or Production,AzureDevOps,Beginner
+job,A collection of pipeline steps that run sequentially on a single agent within a stage,AzureDevOps,Beginner
+step,An individual task or script within a pipeline job that performs one specific action,AzureDevOps,Beginner
+task,A pre-built pipeline step provided by Microsoft or the marketplace (e.g. DotNetCoreCLI@2),AzureDevOps,Beginner
+agent pool,A collection of CI/CD agents available to execute pipeline jobs on demand,AzureDevOps,Intermediate
+hosted agent,A Microsoft-managed cloud-based pipeline agent with a fresh isolated environment per run,AzureDevOps,Intermediate
+self-hosted agent,A pipeline agent managed by the team running on team-owned infrastructure,AzureDevOps,Intermediate
+artifact feed,A package repository in Azure Artifacts for hosting and sharing packages within the organization,AzureDevOps,Intermediate
+upstream source,A connected external package source that Azure Artifacts proxies and caches locally,AzureDevOps,Advanced
+pull request policy,A rule enforced on pull requests such as required reviewers or mandatory build validation,AzureDevOps,Intermediate
+branch policy,A set of enforcements on a Git branch controlling direct pushes and merge requirements,AzureDevOps,Intermediate
+required reviewer,A person or group that must approve a pull request before it can be merged,AzureDevOps,Beginner
+auto-complete,A pull request setting that automatically merges the PR when all configured policies are satisfied,AzureDevOps,Intermediate
+squash merge,Combining all commits from a feature branch into a single commit on the target branch,AzureDevOps,Intermediate
+rebase merge,Replaying commits from a feature branch on top of the target branch for a linear history,AzureDevOps,Intermediate
+merge strategy,The policy controlling how pull requests are integrated into a target branch,AzureDevOps,Intermediate
+deployment environment,An Azure Pipelines deployment target with approval gates / history and access controls,AzureDevOps,Intermediate
+approval gate,A manual or automated check that must pass before a deployment to an environment proceeds,AzureDevOps,Intermediate
+deployment group,A set of machines registered in Azure Pipelines used as named deployment targets,AzureDevOps,Advanced
+service connection,A stored credential in Azure DevOps that pipelines use to authenticate with external services,AzureDevOps,Intermediate
+variable group,A collection of variables shared and reused across multiple pipelines in Azure DevOps,AzureDevOps,Intermediate
+pipeline variable,A name-value pair available to all jobs and steps within a pipeline run,AzureDevOps,Beginner
+secret variable,A pipeline variable whose value is masked in logs and not exposed to scripts by default,AzureDevOps,Intermediate
+runtime parameter,A user-supplied input value passed to a pipeline at the time it is triggered,AzureDevOps,Intermediate
+CI trigger,A trigger that automatically starts a pipeline when code is pushed to a specified branch,AzureDevOps,Beginner
+PR trigger,A trigger that runs a validation pipeline when a pull request is opened or updated,AzureDevOps,Beginner
+scheduled trigger,A trigger that starts a pipeline run at a configured recurring time interval,AzureDevOps,Intermediate
+pipeline template,A reusable YAML file defining common pipeline steps that can be imported by other pipelines,AzureDevOps,Intermediate
+pipeline library,A collection of variable groups and secure files accessible across an Azure DevOps project,AzureDevOps,Intermediate
+test run,A set of test case executions recorded in Azure Test Plans during a testing session,AzureDevOps,Intermediate
+test plan,A grouping of test suites and cases organised by release or feature in Azure Test Plans,AzureDevOps,Intermediate
+test suite,A collection of related test cases grouped under a test plan in Azure Test Plans,AzureDevOps,Beginner
+test case,A documented set of steps and expected results validating a specific system behaviour,AzureDevOps,Beginner
+test configuration,A combination of OS / browser and device settings applied when running test cases,AzureDevOps,Intermediate
+bug linking,Associating a defect work item with the failing test case that discovered it in Azure Test Plans,AzureDevOps,Intermediate
+query,A saved filter in Azure Boards returning work items matching specific field criteria,AzureDevOps,Beginner
+delivery plan,A visual timeline in Azure DevOps showing team work items distributed across sprints,AzureDevOps,Intermediate
+velocity widget,A dashboard widget in Azure Boards showing story points completed per sprint over time,AzureDevOps,Intermediate
+sprint burndown widget,A dashboard widget showing remaining work in the current sprint plotted against time,AzureDevOps,Intermediate
+wiki,A built-in documentation space in Azure DevOps for writing team and project documentation,AzureDevOps,Beginner
+permissions,Access controls in Azure DevOps defining what actions users and groups are allowed to perform,AzureDevOps,Intermediate
+security group,A group of users in Azure DevOps sharing common permission and access settings,AzureDevOps,Intermediate
+stakeholder access,A free Azure DevOps access level allowing users to view and comment but not write code,AzureDevOps,Beginner
+basic access,The standard Azure DevOps access level required for full development and testing features,AzureDevOps,Beginner
+advanced security,GitHub Advanced Security integrated into Azure DevOps for code scanning and secret detection,AzureDevOps,Advanced
+dependency tracking,Linking work items to explicitly represent dependencies between tasks or across teams,AzureDevOps,Intermediate
+work item template,A pre-filled work item form in Azure Boards used to quickly create common item types,AzureDevOps,Intermediate
+Epic work item,The highest-level work item type in Azure DevOps representing a large body of business work,AzureDevOps,Beginner
+Feature work item,A mid-level work item type in Azure DevOps representing a significant product capability,AzureDevOps,Beginner
+User Story work item,A work item type in Azure DevOps describing a user need written in story format,AzureDevOps,Beginner
+Task work item,A work item type in Azure DevOps representing a concrete unit of implementation work,AzureDevOps,Beginner
+Bug work item,A work item type in Azure DevOps tracking a defect or unexpected product behaviour,AzureDevOps,Beginner
+sprint capacity,The total available work hours per team member in a sprint configured in Azure Boards,AzureDevOps,Intermediate
+release definition,A classic release pipeline in Azure Pipelines defining all deployment stages and approval gates,AzureDevOps,Intermediate
+deployment slot,An Azure App Service feature allowing staging deployments and zero-downtime slot swapping,AzureDevOps,Advanced
+slot swap,Exchanging the content of two Azure App Service deployment slots for a zero-downtime release,AzureDevOps,Advanced
+environments in YAML,Named deployment targets defined in YAML pipelines with associated approval and check policies,AzureDevOps,Advanced
+checks,Automated or manual validations configured on environments that must pass before deployment proceeds,AzureDevOps,Intermediate
+multi-stage pipeline,An Azure Pipelines YAML pipeline with multiple distinct stages each deploying to a different environment,AzureDevOps,Advanced
+pipeline run,A single execution of an Azure Pipeline triggered manually or by a configured trigger event,AzureDevOps,Beginner
+retention policy,A configuration in Azure DevOps specifying how long pipeline run artifacts and logs are kept,AzureDevOps,Intermediate
+test results dashboard,A built-in Azure DevOps view showing pass/fail rates and test execution trends over time,AzureDevOps,Intermediate
+kick off,To formally start a project or meeting,GeneralWorkplace,Beginner
+wrap up,To bring a meeting or task to a conclusion,GeneralWorkplace,Beginner
+follow up,To check on the progress of an action item or previous request,GeneralWorkplace,Beginner
+touch base,To make brief contact with a colleague to exchange status or check in,GeneralWorkplace,Beginner
+sync up,To coordinate and align with teammates on shared work,GeneralWorkplace,Beginner
+reach out,To contact someone for information / help or collaboration,GeneralWorkplace,Beginner
+loop in,To include someone in an email chain or conversation they were previously excluded from,GeneralWorkplace,Beginner
+heads up,An advance notice or early warning about something that will happen,GeneralWorkplace,Beginner
+push back,To express disagreement or resistance to a proposal or decision,GeneralWorkplace,Intermediate
+sign off,To give formal approval to a decision / document or deliverable,GeneralWorkplace,Beginner
+drill down,To examine something in increasing detail to understand it fully,GeneralWorkplace,Beginner
+flag,To highlight or draw attention to an issue or concern for discussion,GeneralWorkplace,Beginner
+unblock,To resolve an obstacle preventing a colleague or team from making progress,GeneralWorkplace,Beginner
+on the same page,Having a shared understanding of the situation / decision or plan,GeneralWorkplace,Beginner
+take ownership,To accept personal responsibility for a task / problem or outcome,GeneralWorkplace,Beginner
+accountability,The obligation to accept responsibility for one's actions and their resulting outcomes,GeneralWorkplace,Intermediate
+proactive,Acting in anticipation of future needs or problems rather than waiting to react,GeneralWorkplace,Beginner
+initiative,The ability to independently start new tasks or propose improvements without being asked,GeneralWorkplace,Intermediate
+cross-functional collaboration,Working effectively with people from different teams / specializations or departments,GeneralWorkplace,Intermediate
+stakeholder management,Building and maintaining productive relationships with people who have an interest in the project,GeneralWorkplace,Intermediate
+executive summary,A concise overview of a document intended for senior decision-makers with limited time,GeneralWorkplace,Intermediate
+elevator pitch,A short persuasive summary of an idea deliverable within the duration of a brief elevator ride,GeneralWorkplace,Beginner
+status update,A brief report communicating current progress on a task or project to stakeholders,GeneralWorkplace,Beginner
+decision log,A record of key project decisions made along with their rationale and who made them,GeneralWorkplace,Intermediate
+trade-off,A compromise where gaining one benefit requires accepting a cost or loss in another area,GeneralWorkplace,Intermediate
+prioritization,The process of ordering work by importance / urgency or business value,GeneralWorkplace,Beginner
+de-prioritize,To lower the priority of a task in favour of more urgent or higher-value work,GeneralWorkplace,Intermediate
+workload,The total amount of work assigned to an individual or team at any given time,GeneralWorkplace,Beginner
+overloaded,Having more work assigned than can be reasonably accomplished in the available time,GeneralWorkplace,Beginner
+blocked,Unable to proceed with a task due to an unresolved dependency or missing information,GeneralWorkplace,Beginner
+handover,Transferring responsibility for a task or project from one person to another clearly,GeneralWorkplace,Intermediate
+knowledge transfer,Sharing information and expertise with a colleague to ensure continuity when someone leaves,GeneralWorkplace,Intermediate
+onboarding,The process of integrating a new team member into the team / tools and project effectively,GeneralWorkplace,Beginner
+offboarding,The process of managing a team member's departure and transitioning their responsibilities,GeneralWorkplace,Intermediate
+subject matter expert,A person with deep specialized knowledge in a particular technical or business domain,GeneralWorkplace,Beginner
+go-to person,The team member everyone consults for expertise on a specific topic or system,GeneralWorkplace,Beginner
+point of contact,The designated person responsible for all communication on a particular matter or project,GeneralWorkplace,Beginner
+business value,The measurable benefit delivered to the organization by completing a piece of work,GeneralWorkplace,Intermediate
+ROI,Return on Investment: a measure of the financial return gained relative to the cost of an effort,GeneralWorkplace,Intermediate
+trade-off analysis,Evaluating the advantages and disadvantages of different options before choosing one,GeneralWorkplace,Intermediate
+decision matrix,A structured tool evaluating multiple options against weighted criteria to guide decisions,GeneralWorkplace,Advanced
+proof of concept,A small implementation demonstrating that a proposed solution is viable before full investment,GeneralWorkplace,Intermediate
+prototype,An early model of a solution built to explore requirements and validate design assumptions quickly,GeneralWorkplace,Intermediate
+discovery phase,A period of research and analysis conducted before committing to building a solution,GeneralWorkplace,Intermediate
+requirements gathering,The process of eliciting and documenting what stakeholders need from a system,GeneralWorkplace,Beginner
+scope,The defined boundaries of work included in a project / sprint or iteration,GeneralWorkplace,Beginner
+out of scope,A feature or activity explicitly excluded from the current project or release boundaries,GeneralWorkplace,Beginner
+in scope,A feature or activity explicitly included and agreed upon for the current project or release,GeneralWorkplace,Beginner
+change request,A formal proposal to alter the agreed scope / timeline or budget of a project,GeneralWorkplace,Intermediate
+risk register,A document listing identified risks with their likelihood / impact and mitigation strategies,GeneralWorkplace,Intermediate
+risk mitigation,Actions taken to reduce the probability or impact of an identified risk materializing,GeneralWorkplace,Intermediate
+contingency plan,A pre-defined plan of action to execute if a specific anticipated risk materializes,GeneralWorkplace,Intermediate
+assumption,A factor believed to be true for planning purposes that has not been formally verified,GeneralWorkplace,Intermediate
+constraint,A limitation or restriction that affects how a project can be executed or what can be delivered,GeneralWorkplace,Intermediate
+critical path,The longest sequence of dependent tasks in a project that determines the minimum completion time,GeneralWorkplace,Advanced
+milestone,A significant point or event marking meaningful progress toward a project goal,GeneralWorkplace,Beginner
+deadline,The latest date by which a task or project must be completed,GeneralWorkplace,Beginner
+target date,A planned completion date for a task or milestone that may be adjusted as circumstances change,GeneralWorkplace,Beginner
+time to market,The total duration from project start to when the product is available to end users,GeneralWorkplace,Intermediate
+overhead,Time or resources spent on non-core activities such as administration / meetings or approvals,GeneralWorkplace,Intermediate
+meeting fatigue,Exhaustion and reduced productivity caused by attending too many unproductive or poorly structured meetings,GeneralWorkplace,Intermediate
+async communication,Exchanging information without requiring all participants to respond at the same time,GeneralWorkplace,Beginner
+synchronous communication,Real-time communication requiring all participants to be simultaneously present and engaged,GeneralWorkplace,Beginner
+documentation,Written or digital material describing a system / process / decision or procedure,GeneralWorkplace,Beginner
+runbook,A step-by-step guide for executing common operational procedures or incident responses,GeneralWorkplace,Intermediate
+playbook,A documented set of strategies and response procedures for handling common situations,GeneralWorkplace,Intermediate
+escalation path,The defined sequence of people to contact when an issue cannot be resolved at the current level,GeneralWorkplace,Intermediate
+war room,A dedicated space or meeting where a team focuses intensively on resolving a critical issue,GeneralWorkplace,Intermediate
+fire fighting,Reactively addressing urgent problems as they arise rather than proactively preventing them,GeneralWorkplace,Intermediate
+root cause,The fundamental underlying reason why a problem or incident occurred,GeneralWorkplace,Beginner
+five whys,A problem-solving technique asking "why" five times to uncover the root cause of an issue,GeneralWorkplace,Intermediate
+lessons learned,Insights gathered from a completed project or incident to improve future work practices,GeneralWorkplace,Intermediate
+continuous improvement mindset,A commitment to consistently seeking small incremental improvements in team processes,GeneralWorkplace,Intermediate
+feedback culture,An organizational norm where constructive feedback is regularly given and openly received,GeneralWorkplace,Intermediate
+psychological safety,The shared belief that the team is safe for interpersonal risk-taking without fear of punishment,GeneralWorkplace,Intermediate
+active listening,Fully concentrating on a speaker to understand their message before formulating a response,GeneralWorkplace,Intermediate
+constructive feedback,Comments that identify specific issues and suggest concrete ways to improve,GeneralWorkplace,Intermediate
+peer review,Evaluation of work or code by colleagues at a similar level of expertise,GeneralWorkplace,Beginner
+360-degree feedback,A performance assessment gathering input from peers / managers and direct reports together,GeneralWorkplace,Advanced
+performance review,A formal evaluation of an employee's work contributions and professional development over a period,GeneralWorkplace,Intermediate
+career development,The ongoing process of improving skills and advancing professionally toward career goals,GeneralWorkplace,Beginner
+mentoring,A relationship where an experienced professional guides a less experienced colleague in their growth,GeneralWorkplace,Beginner
+coaching,Supporting someone to develop skills and find their own solutions through structured questioning,GeneralWorkplace,Intermediate
+technical interview,A job interview evaluating a candidate's technical skills / problem-solving and coding ability,GeneralWorkplace,Intermediate
+whiteboard session,An informal collaborative meeting where ideas are sketched and explored visually in real time,GeneralWorkplace,Beginner
+brainstorming,A group creativity technique generating many ideas rapidly without immediate criticism or filtering,GeneralWorkplace,Beginner
+affinity mapping,A technique grouping related ideas on a shared canvas to identify patterns and themes,GeneralWorkplace,Intermediate
+impact vs effort matrix,A prioritisation tool plotting tasks by their expected business impact and the effort required,GeneralWorkplace,Intermediate
+OKR,Objectives and Key Results: a goal-setting framework aligning teams around measurable ambitious outcomes,GeneralWorkplace,Intermediate
+KPI,Key Performance Indicator: a measurable value showing how effectively an objective is being achieved,GeneralWorkplace,Intermediate
+north star metric,The single most important metric that best captures the core value delivered to users,GeneralWorkplace,Advanced
+quarterly review,A formal assessment of team or project performance conducted at the end of each business quarter,GeneralWorkplace,Intermediate
+annual planning,Setting organizational or team goals and allocating budget and resources for the coming year,GeneralWorkplace,Intermediate
+alignment meeting,A meeting focused on ensuring all stakeholders agree on priorities / direction and expectations,GeneralWorkplace,Intermediate
+all-hands meeting,A company-wide meeting where leadership shares strategy and updates with all employees,GeneralWorkplace,Beginner
+town hall,A meeting format where employees can ask questions and raise concerns directly with leadership,GeneralWorkplace,Beginner
+one-on-one meeting,A private scheduled meeting between a manager and a direct report to discuss progress and concerns,GeneralWorkplace,Beginner
+information radiator,A visible display of real-time project information accessible to all team members in the workspace,GeneralWorkplace,Intermediate
+Kanban board,A visual board organising work items into columns representing their current workflow state,GeneralWorkplace,Beginner
+WIP,Work in Progress: any task that has been started but not yet fully completed and delivered,GeneralWorkplace,Beginner
+backlog grooming,Reviewing and refining backlog items to ensure they are well-defined and ready for future sprints,GeneralWorkplace,Beginner
+governance,The framework of policies / processes and authority structures managing an organization or project,GeneralWorkplace,Advanced
+compliance,Adhering to applicable laws / regulations and internal policies relevant to the business domain,GeneralWorkplace,Intermediate
+audit trail,A chronological record of system or process events supporting accountability and regulatory compliance,GeneralWorkplace,Intermediate
+data privacy,Protecting personal and sensitive information from unauthorized access or disclosure,GeneralWorkplace,Intermediate
+GDPR,General Data Protection Regulation: EU law governing how personal data must be collected and handled,GeneralWorkplace,Intermediate
+multi-factor authentication,Requiring two or more verification methods to authenticate a user before granting access,GeneralWorkplace,Intermediate
+single sign-on,Allowing a user to authenticate once and access multiple systems without logging in again,GeneralWorkplace,Intermediate
+vendor management,Overseeing relationships and contracts with external service providers and third-party suppliers,GeneralWorkplace,Advanced
+SLA management,Monitoring and enforcing compliance with agreed service level agreements with vendors or clients,GeneralWorkplace,Intermediate
+total cost of ownership,The complete cost of acquiring / operating and maintaining a system over its entire lifetime,GeneralWorkplace,Advanced
+budget variance,The difference between planned and actual spending for a project or organizational period,GeneralWorkplace,Intermediate
+headcount,The total number of people employed in a team or organization at a given time,GeneralWorkplace,Beginner
+resource allocation,Assigning available people / tools and budget to specific tasks or projects,GeneralWorkplace,Intermediate
+utilization rate,The percentage of available team capacity that is being productively used on work,GeneralWorkplace,Advanced
+burn rate,The rate at which a team or project is spending its allocated budget or consuming resources,GeneralWorkplace,Intermediate
+feature request,A formal or informal suggestion for adding new functionality to a product from a user,GeneralWorkplace,Beginner
+user feedback,Input from users about their experience / problems and needs when using a product,GeneralWorkplace,Beginner
+net promoter score,A metric measuring customer loyalty based on the likelihood that users would recommend the product,GeneralWorkplace,Intermediate
+pain point,A specific recurring problem or frustration experienced by users or customers,GeneralWorkplace,Beginner
+user experience,The overall quality of a person's interaction with a product including ease of use and satisfaction,GeneralWorkplace,Beginner
+usability,How easily users can learn to operate a system and accomplish their intended tasks,GeneralWorkplace,Beginner
+accessibility,The degree to which a product can be used effectively by people with diverse abilities and needs,GeneralWorkplace,Intermediate
+localization,Adapting software to support a specific locale including language / date format and regional conventions,GeneralWorkplace,Intermediate
+internationalization,Designing software to support multiple locales without requiring core engineering changes per region,GeneralWorkplace,Advanced
+go-live,The date on which a new system or feature becomes officially available to end users in production,GeneralWorkplace,Beginner
+cutover,The transition from an old system to a new replacement system,GeneralWorkplace,Intermediate
+rollout plan,A documented strategy for releasing a new system or feature progressively to users,GeneralWorkplace,Intermediate
+pilot program,A small-scale trial of a new system or process conducted before committing to full rollout,GeneralWorkplace,Intermediate
+early adopter,A person who adopts new technology or processes before the majority of potential users,GeneralWorkplace,Beginner
+digital transformation,Integrating digital technology across all areas of a business to fundamentally improve operations,GeneralWorkplace,Intermediate
+technical roadmap,A timeline showing planned technical improvements and architecture evolution decisions,GeneralWorkplace,Intermediate
+architectural review,A formal assessment of a system design against technical standards and best practices,GeneralWorkplace,Advanced
+on-premises,Software or infrastructure hosted and maintained within the organization's own data centre,GeneralWorkplace,Beginner
+hybrid cloud,An environment combining private on-premises infrastructure with public cloud resources,GeneralWorkplace,Intermediate
+meeting hygiene,Practices that make meetings more effective such as using agendas / starting on time and publishing notes,GeneralWorkplace,Intermediate
+context switching cost,The measurable productivity loss caused by frequently shifting between different unrelated tasks,GeneralWorkplace,Intermediate
+deep work,A state of distraction-free concentration allowing high-quality output on cognitively demanding tasks,GeneralWorkplace,Intermediate
+flow state,A mental state of complete immersion and energized focus producing peak performance in an activity,GeneralWorkplace,Intermediate
+pair working,Two people actively collaborating on the same task to improve quality and share knowledge,GeneralWorkplace,Intermediate
+mob working,An entire group working together on a single task at one time with rotating active roles,GeneralWorkplace,Advanced
+escalation matrix,A chart defining who should be contacted at each severity level of an escalating issue,GeneralWorkplace,Intermediate
+proactive maintenance,Performing preventive work before problems occur to reduce the likelihood of future failures,GeneralWorkplace,Intermediate
+inclusive communication,Using language and practices ensuring all team members can participate equally and feel heard,GeneralWorkplace,Intermediate
+action-driven meeting,A meeting structured to produce concrete assigned actions rather than just discussion,GeneralWorkplace,Intermediate
+retrospective outcome,The decisions and committed improvement actions resulting from a team retrospective meeting,GeneralWorkplace,Beginner
+async first,A communication approach that defaults to asynchronous methods to minimize unnecessary synchronous meetings,GeneralWorkplace,Intermediate
+open door policy,A management practice where leaders make themselves available for unscheduled employee conversations,GeneralWorkplace,Beginner
+knowledge base,A centralized repository of documented information and solutions accessible to the whole team,GeneralWorkplace,Beginner
+post-implementation review,A formal assessment after a project or release evaluating outcomes against original objectives,GeneralWorkplace,Advanced
+time boxing,Allocating a fixed maximum time to a task or discussion and stopping when that time expires,GeneralWorkplace,Beginner
+scope freeze,A decision to stop accepting new requirements in order to protect a project's committed timeline,GeneralWorkplace,Intermediate
+technical briefing,A meeting providing detailed technical information to stakeholders who need to understand a system,GeneralWorkplace,Intermediate
+walkthrough,A structured review of a document / code or design where the author leads participants through it,GeneralWorkplace,Intermediate
+EHR,Electronic Health Record: a digital version of a patient's complete medical history managed by healthcare providers,MedicalSoftware,Beginner
+EMR,Electronic Medical Record: a digital chart from a single healthcare provider practice,MedicalSoftware,Beginner
+HL7,Health Level 7: international standards for exchanging clinical and administrative healthcare information,MedicalSoftware,Intermediate
+FHIR,Fast Healthcare Interoperability Resources: a modern HL7 standard for exchanging health data via REST APIs,MedicalSoftware,Intermediate
+ICD code,International Classification of Diseases code: a standardized code representing diagnoses and clinical conditions,MedicalSoftware,Intermediate
+CPT code,Current Procedural Terminology code: a standardized code identifying medical procedures for billing purposes,MedicalSoftware,Intermediate
+SNOMED CT,A comprehensive multilingual clinical healthcare terminology standard for representing clinical concepts,MedicalSoftware,Advanced
+LOINC,Logical Observation Identifiers Names and Codes: a standard for identifying medical laboratory and clinical observations,MedicalSoftware,Advanced
+DICOM,Digital Imaging and Communications in Medicine: a standard for medical imaging data storage and transmission,MedicalSoftware,Advanced
+HIPAA,Health Insurance Portability and Accountability Act: US law protecting patient health information privacy,MedicalSoftware,Intermediate
+PHI,Protected Health Information: individually identifiable health data protected under HIPAA,MedicalSoftware,Intermediate
+de-identification,Removing all patient identifiers from health data so it cannot be traced back to any individual,MedicalSoftware,Advanced
+clinical data repository,A centralized database storing patient data from multiple systems for unified clinical access,MedicalSoftware,Advanced
+interoperability,The ability of different health IT systems to exchange and meaningfully use shared patient data,MedicalSoftware,Intermediate
+data exchange,The transfer of structured health information between different healthcare organizations or systems,MedicalSoftware,Intermediate
+patient portal,A secure online platform allowing patients to access their health records and communicate with providers,MedicalSoftware,Beginner
+care coordination,Organizing patient care activities across multiple providers and settings to achieve safe outcomes,MedicalSoftware,Intermediate
+care pathway,A standardized evidence-based plan outlining the typical sequence of care for a specific condition,MedicalSoftware,Advanced
+clinical decision support,Systems providing real-time knowledge and patient data to assist clinicians in decision-making,MedicalSoftware,Advanced
+adverse event,An unexpected harmful outcome experienced by a patient during or after medical care,MedicalSoftware,Intermediate
+medication reconciliation,Comparing a patient's medication orders to all medications the patient is currently taking,MedicalSoftware,Advanced
+drug interaction,An effect occurring when two or more medications influence each other's activity in the body,MedicalSoftware,Intermediate
+contraindication,A condition or factor making a particular treatment inadvisable for a specific patient,MedicalSoftware,Intermediate
+formulary,A list of prescription drugs covered by a health plan for reimbursement,MedicalSoftware,Intermediate
+prior authorization,A requirement that a provider obtain payer approval before prescribing a specific treatment,MedicalSoftware,Advanced
+claims processing,The workflow of submitting / adjudicating and paying health insurance claims,MedicalSoftware,Intermediate
+revenue cycle management,The financial process covering patient registration / billing and collections in healthcare organizations,MedicalSoftware,Advanced
+master patient index,A database linking patient records across all systems within a healthcare organization,MedicalSoftware,Advanced
+patient matching,Identifying and linking records belonging to the same patient across different health systems,MedicalSoftware,Advanced
+duplicate record,Multiple separate system entries for the same patient requiring identification and reconciliation,MedicalSoftware,Intermediate
+data quality,The degree to which health data is accurate / complete / timely and consistent for clinical use,MedicalSoftware,Intermediate
+regulatory compliance,Adhering to laws and standards governing healthcare information technology systems,MedicalSoftware,Intermediate
+FDA clearance,Authorization from the US Food and Drug Administration allowing a medical device to be marketed,MedicalSoftware,Advanced
+CE marking,A certification indicating a medical device conforms to European health / safety and environmental standards,MedicalSoftware,Advanced
+SaMD,Software as a Medical Device: software intended to diagnose / treat or monitor a medical condition,MedicalSoftware,Advanced
+IEC 62304,An international standard defining software development lifecycle processes for medical device software,MedicalSoftware,Advanced
+risk management,A systematic process for identifying / evaluating and controlling risks in medical software per ISO 14971,MedicalSoftware,Advanced
+hazard,A potential source of harm in a medical device or health information technology system,MedicalSoftware,Intermediate
+severity classification,Rating the potential level of patient harm from a software failure for risk management purposes,MedicalSoftware,Advanced
+usability engineering,Applying human factors principles to medical software design following IEC 62366 standard,MedicalSoftware,Advanced
+verification,Confirming that a medical software system meets its specified design and functional requirements,MedicalSoftware,Advanced
+validation,Confirming that a medical software system meets its intended use and real user needs in practice,MedicalSoftware,Advanced
+test traceability,Linking test cases to requirements to demonstrate complete test coverage for regulatory submissions,MedicalSoftware,Advanced
+change control,A formal process ensuring all changes to validated medical software are reviewed and fully documented,MedicalSoftware,Advanced
+CAPA,Corrective and Preventive Action: a process addressing root causes of quality problems to prevent recurrence,MedicalSoftware,Advanced
+quality management system,A documented system of policies and procedures ensuring consistent medical product quality,MedicalSoftware,Advanced
+ISO 13485,An international standard for quality management systems in medical device manufacturing organizations,MedicalSoftware,Advanced
+traceability matrix,A document mapping requirements to design elements / test cases and recorded test results,MedicalSoftware,Advanced
+installation qualification,Testing confirming that medical software is installed correctly in its intended deployment environment,MedicalSoftware,Advanced
+operational qualification,Testing confirming that medical software operates correctly and reliably in the deployment environment,MedicalSoftware,Advanced
+design history file,A compilation of records describing the complete design history of a finished medical device,MedicalSoftware,Advanced
+technical file,Documentation demonstrating that a medical device meets all applicable regulatory requirements in Europe,MedicalSoftware,Advanced
+post-market surveillance,Ongoing monitoring of a deployed medical device's performance and patient safety after market release,MedicalSoftware,Advanced
+incident reporting,The formal process of notifying regulatory authorities of serious adverse events involving a medical device,MedicalSoftware,Advanced
+audit log (medical),A chronological record of all access and changes to patient data for compliance and investigation purposes,MedicalSoftware,Intermediate
+access control (medical),Mechanisms restricting which healthcare users can view or modify specific patient records,MedicalSoftware,Intermediate
+anonymization,Irreversibly altering patient data so that individuals cannot be identified by any reasonable means,MedicalSoftware,Advanced
+pseudonymization,Replacing patient identifiers with artificial codes while retaining the ability to re-identify when authorized,MedicalSoftware,Advanced
+health data breach,An unauthorized access to or disclosure of protected health information requiring notification,MedicalSoftware,Advanced

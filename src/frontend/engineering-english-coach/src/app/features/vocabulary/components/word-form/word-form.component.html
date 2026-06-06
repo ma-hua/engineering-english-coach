@@ -1,0 +1,75 @@
+<h1>{{ isEditMode ? 'Edit Word' : 'New Word' }}</h1>
+
+<form [formGroup]="form" (ngSubmit)="submit()" class="flex-col gap-16">
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Term</mat-label>
+    <input matInput formControlName="term" placeholder="e.g. sprint retrospective" />
+    <mat-error>Term is required</mat-error>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Meaning</mat-label>
+    <textarea matInput formControlName="meaning" rows="3" placeholder="Definition..."></textarea>
+    <mat-error>Meaning is required</mat-error>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>中文释义 (Chinese Meaning, optional)</mat-label>
+    <textarea matInput formControlName="chineseMeaning" rows="2" placeholder="中文解释..."></textarea>
+  </mat-form-field>
+
+  <div class="flex-row gap-16">
+    <mat-form-field appearance="outline">
+      <mat-label>Category</mat-label>
+      <mat-select formControlName="category">
+        @for (cat of categories; track cat) {
+          <mat-option [value]="cat">{{ cat }}</mat-option>
+        }
+      </mat-select>
+      <mat-error>Category is required</mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Difficulty</mat-label>
+      <mat-select formControlName="difficulty">
+        @for (diff of difficulties; track diff) {
+          <mat-option [value]="diff">{{ diff }}</mat-option>
+        }
+      </mat-select>
+      <mat-error>Difficulty is required</mat-error>
+    </mat-form-field>
+  </div>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Source (optional)</mat-label>
+    <input matInput formControlName="source" placeholder="e.g. Scrum Guide 2020" />
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Notes (optional)</mat-label>
+    <textarea matInput formControlName="notes" rows="2"></textarea>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Tags</mat-label>
+    <mat-chip-grid #chipGrid>
+      @for (tag of tags(); track tag) {
+        <mat-chip-row (removed)="removeTag(tag)">
+          {{ tag }}
+          <button matChipRemove><mat-icon>cancel</mat-icon></button>
+        </mat-chip-row>
+      }
+    </mat-chip-grid>
+    <input placeholder="Add tag..."
+           [matChipInputFor]="chipGrid"
+           [matChipInputSeparatorKeyCodes]="separatorKeysCodes"
+           (matChipInputTokenEnd)="addTag($event)" />
+  </mat-form-field>
+
+  <div class="flex-row gap-16">
+    <button mat-button type="button" routerLink="/vocabulary">Cancel</button>
+    <button mat-flat-button color="primary" type="submit" [disabled]="form.invalid">
+      {{ isEditMode ? 'Save Changes' : 'Create Word' }}
+    </button>
+  </div>
+</form>

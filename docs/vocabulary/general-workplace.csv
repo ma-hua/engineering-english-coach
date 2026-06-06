@@ -1,0 +1,155 @@
+Term,Meaning,Category,Difficulty
+kick off,To formally start a project or meeting,GeneralWorkplace,Beginner
+wrap up,To bring a meeting or task to a conclusion,GeneralWorkplace,Beginner
+follow up,To check on the progress of an action item or previous request,GeneralWorkplace,Beginner
+touch base,To make brief contact with a colleague to exchange status or check in,GeneralWorkplace,Beginner
+sync up,To coordinate and align with teammates on shared work,GeneralWorkplace,Beginner
+reach out,To contact someone for information / help or collaboration,GeneralWorkplace,Beginner
+loop in,To include someone in an email chain or conversation they were previously excluded from,GeneralWorkplace,Beginner
+heads up,An advance notice or early warning about something that will happen,GeneralWorkplace,Beginner
+push back,To express disagreement or resistance to a proposal or decision,GeneralWorkplace,Intermediate
+sign off,To give formal approval to a decision / document or deliverable,GeneralWorkplace,Beginner
+drill down,To examine something in increasing detail to understand it fully,GeneralWorkplace,Beginner
+flag,To highlight or draw attention to an issue or concern for discussion,GeneralWorkplace,Beginner
+unblock,To resolve an obstacle preventing a colleague or team from making progress,GeneralWorkplace,Beginner
+on the same page,Having a shared understanding of the situation / decision or plan,GeneralWorkplace,Beginner
+take ownership,To accept personal responsibility for a task / problem or outcome,GeneralWorkplace,Beginner
+accountability,The obligation to accept responsibility for one's actions and their resulting outcomes,GeneralWorkplace,Intermediate
+proactive,Acting in anticipation of future needs or problems rather than waiting to react,GeneralWorkplace,Beginner
+initiative,The ability to independently start new tasks or propose improvements without being asked,GeneralWorkplace,Intermediate
+cross-functional collaboration,Working effectively with people from different teams / specializations or departments,GeneralWorkplace,Intermediate
+stakeholder management,Building and maintaining productive relationships with people who have an interest in the project,GeneralWorkplace,Intermediate
+executive summary,A concise overview of a document intended for senior decision-makers with limited time,GeneralWorkplace,Intermediate
+elevator pitch,A short persuasive summary of an idea deliverable within the duration of a brief elevator ride,GeneralWorkplace,Beginner
+status update,A brief report communicating current progress on a task or project to stakeholders,GeneralWorkplace,Beginner
+decision log,A record of key project decisions made along with their rationale and who made them,GeneralWorkplace,Intermediate
+trade-off,A compromise where gaining one benefit requires accepting a cost or loss in another area,GeneralWorkplace,Intermediate
+prioritization,The process of ordering work by importance / urgency or business value,GeneralWorkplace,Beginner
+de-prioritize,To lower the priority of a task in favour of more urgent or higher-value work,GeneralWorkplace,Intermediate
+workload,The total amount of work assigned to an individual or team at any given time,GeneralWorkplace,Beginner
+overloaded,Having more work assigned than can be reasonably accomplished in the available time,GeneralWorkplace,Beginner
+blocked,Unable to proceed with a task due to an unresolved dependency or missing information,GeneralWorkplace,Beginner
+handover,Transferring responsibility for a task or project from one person to another clearly,GeneralWorkplace,Intermediate
+knowledge transfer,Sharing information and expertise with a colleague to ensure continuity when someone leaves,GeneralWorkplace,Intermediate
+onboarding,The process of integrating a new team member into the team / tools and project effectively,GeneralWorkplace,Beginner
+offboarding,The process of managing a team member's departure and transitioning their responsibilities,GeneralWorkplace,Intermediate
+subject matter expert,A person with deep specialized knowledge in a particular technical or business domain,GeneralWorkplace,Beginner
+go-to person,The team member everyone consults for expertise on a specific topic or system,GeneralWorkplace,Beginner
+point of contact,The designated person responsible for all communication on a particular matter or project,GeneralWorkplace,Beginner
+business value,The measurable benefit delivered to the organization by completing a piece of work,GeneralWorkplace,Intermediate
+ROI,Return on Investment: a measure of the financial return gained relative to the cost of an effort,GeneralWorkplace,Intermediate
+trade-off analysis,Evaluating the advantages and disadvantages of different options before choosing one,GeneralWorkplace,Intermediate
+decision matrix,A structured tool evaluating multiple options against weighted criteria to guide decisions,GeneralWorkplace,Advanced
+proof of concept,A small implementation demonstrating that a proposed solution is viable before full investment,GeneralWorkplace,Intermediate
+prototype,An early model of a solution built to explore requirements and validate design assumptions quickly,GeneralWorkplace,Intermediate
+discovery phase,A period of research and analysis conducted before committing to building a solution,GeneralWorkplace,Intermediate
+requirements gathering,The process of eliciting and documenting what stakeholders need from a system,GeneralWorkplace,Beginner
+scope,The defined boundaries of work included in a project / sprint or iteration,GeneralWorkplace,Beginner
+out of scope,A feature or activity explicitly excluded from the current project or release boundaries,GeneralWorkplace,Beginner
+in scope,A feature or activity explicitly included and agreed upon for the current project or release,GeneralWorkplace,Beginner
+change request,A formal proposal to alter the agreed scope / timeline or budget of a project,GeneralWorkplace,Intermediate
+risk register,A document listing identified risks with their likelihood / impact and mitigation strategies,GeneralWorkplace,Intermediate
+risk mitigation,Actions taken to reduce the probability or impact of an identified risk materializing,GeneralWorkplace,Intermediate
+contingency plan,A pre-defined plan of action to execute if a specific anticipated risk materializes,GeneralWorkplace,Intermediate
+assumption,A factor believed to be true for planning purposes that has not been formally verified,GeneralWorkplace,Intermediate
+constraint,A limitation or restriction that affects how a project can be executed or what can be delivered,GeneralWorkplace,Intermediate
+critical path,The longest sequence of dependent tasks in a project that determines the minimum completion time,GeneralWorkplace,Advanced
+milestone,A significant point or event marking meaningful progress toward a project goal,GeneralWorkplace,Beginner
+deadline,The latest date by which a task or project must be completed,GeneralWorkplace,Beginner
+target date,A planned completion date for a task or milestone that may be adjusted as circumstances change,GeneralWorkplace,Beginner
+time to market,The total duration from project start to when the product is available to end users,GeneralWorkplace,Intermediate
+overhead,Time or resources spent on non-core activities such as administration / meetings or approvals,GeneralWorkplace,Intermediate
+meeting fatigue,Exhaustion and reduced productivity caused by attending too many unproductive or poorly structured meetings,GeneralWorkplace,Intermediate
+async communication,Exchanging information without requiring all participants to respond at the same time,GeneralWorkplace,Beginner
+synchronous communication,Real-time communication requiring all participants to be simultaneously present and engaged,GeneralWorkplace,Beginner
+documentation,Written or digital material describing a system / process / decision or procedure,GeneralWorkplace,Beginner
+runbook,A step-by-step guide for executing common operational procedures or incident responses,GeneralWorkplace,Intermediate
+playbook,A documented set of strategies and response procedures for handling common situations,GeneralWorkplace,Intermediate
+escalation path,The defined sequence of people to contact when an issue cannot be resolved at the current level,GeneralWorkplace,Intermediate
+war room,A dedicated space or meeting where a team focuses intensively on resolving a critical issue,GeneralWorkplace,Intermediate
+fire fighting,Reactively addressing urgent problems as they arise rather than proactively preventing them,GeneralWorkplace,Intermediate
+root cause,The fundamental underlying reason why a problem or incident occurred,GeneralWorkplace,Beginner
+five whys,A problem-solving technique asking "why" five times to uncover the root cause of an issue,GeneralWorkplace,Intermediate
+lessons learned,Insights gathered from a completed project or incident to improve future work practices,GeneralWorkplace,Intermediate
+continuous improvement mindset,A commitment to consistently seeking small incremental improvements in team processes,GeneralWorkplace,Intermediate
+feedback culture,An organizational norm where constructive feedback is regularly given and openly received,GeneralWorkplace,Intermediate
+psychological safety,The shared belief that the team is safe for interpersonal risk-taking without fear of punishment,GeneralWorkplace,Intermediate
+active listening,Fully concentrating on a speaker to understand their message before formulating a response,GeneralWorkplace,Intermediate
+constructive feedback,Comments that identify specific issues and suggest concrete ways to improve,GeneralWorkplace,Intermediate
+peer review,Evaluation of work or code by colleagues at a similar level of expertise,GeneralWorkplace,Beginner
+360-degree feedback,A performance assessment gathering input from peers / managers and direct reports together,GeneralWorkplace,Advanced
+performance review,A formal evaluation of an employee's work contributions and professional development over a period,GeneralWorkplace,Intermediate
+career development,The ongoing process of improving skills and advancing professionally toward career goals,GeneralWorkplace,Beginner
+mentoring,A relationship where an experienced professional guides a less experienced colleague in their growth,GeneralWorkplace,Beginner
+coaching,Supporting someone to develop skills and find their own solutions through structured questioning,GeneralWorkplace,Intermediate
+technical interview,A job interview evaluating a candidate's technical skills / problem-solving and coding ability,GeneralWorkplace,Intermediate
+whiteboard session,An informal collaborative meeting where ideas are sketched and explored visually in real time,GeneralWorkplace,Beginner
+brainstorming,A group creativity technique generating many ideas rapidly without immediate criticism or filtering,GeneralWorkplace,Beginner
+affinity mapping,A technique grouping related ideas on a shared canvas to identify patterns and themes,GeneralWorkplace,Intermediate
+impact vs effort matrix,A prioritisation tool plotting tasks by their expected business impact and the effort required,GeneralWorkplace,Intermediate
+OKR,Objectives and Key Results: a goal-setting framework aligning teams around measurable ambitious outcomes,GeneralWorkplace,Intermediate
+KPI,Key Performance Indicator: a measurable value showing how effectively an objective is being achieved,GeneralWorkplace,Intermediate
+north star metric,The single most important metric that best captures the core value delivered to users,GeneralWorkplace,Advanced
+quarterly review,A formal assessment of team or project performance conducted at the end of each business quarter,GeneralWorkplace,Intermediate
+annual planning,Setting organizational or team goals and allocating budget and resources for the coming year,GeneralWorkplace,Intermediate
+alignment meeting,A meeting focused on ensuring all stakeholders agree on priorities / direction and expectations,GeneralWorkplace,Intermediate
+all-hands meeting,A company-wide meeting where leadership shares strategy and updates with all employees,GeneralWorkplace,Beginner
+town hall,A meeting format where employees can ask questions and raise concerns directly with leadership,GeneralWorkplace,Beginner
+one-on-one meeting,A private scheduled meeting between a manager and a direct report to discuss progress and concerns,GeneralWorkplace,Beginner
+information radiator,A visible display of real-time project information accessible to all team members in the workspace,GeneralWorkplace,Intermediate
+Kanban board,A visual board organising work items into columns representing their current workflow state,GeneralWorkplace,Beginner
+WIP,Work in Progress: any task that has been started but not yet fully completed and delivered,GeneralWorkplace,Beginner
+backlog grooming,Reviewing and refining backlog items to ensure they are well-defined and ready for future sprints,GeneralWorkplace,Beginner
+governance,The framework of policies / processes and authority structures managing an organization or project,GeneralWorkplace,Advanced
+compliance,Adhering to applicable laws / regulations and internal policies relevant to the business domain,GeneralWorkplace,Intermediate
+audit trail,A chronological record of system or process events supporting accountability and regulatory compliance,GeneralWorkplace,Intermediate
+data privacy,Protecting personal and sensitive information from unauthorized access or disclosure,GeneralWorkplace,Intermediate
+GDPR,General Data Protection Regulation: EU law governing how personal data must be collected and handled,GeneralWorkplace,Intermediate
+multi-factor authentication,Requiring two or more verification methods to authenticate a user before granting access,GeneralWorkplace,Intermediate
+single sign-on,Allowing a user to authenticate once and access multiple systems without logging in again,GeneralWorkplace,Intermediate
+vendor management,Overseeing relationships and contracts with external service providers and third-party suppliers,GeneralWorkplace,Advanced
+SLA management,Monitoring and enforcing compliance with agreed service level agreements with vendors or clients,GeneralWorkplace,Intermediate
+total cost of ownership,The complete cost of acquiring / operating and maintaining a system over its entire lifetime,GeneralWorkplace,Advanced
+budget variance,The difference between planned and actual spending for a project or organizational period,GeneralWorkplace,Intermediate
+headcount,The total number of people employed in a team or organization at a given time,GeneralWorkplace,Beginner
+resource allocation,Assigning available people / tools and budget to specific tasks or projects,GeneralWorkplace,Intermediate
+utilization rate,The percentage of available team capacity that is being productively used on work,GeneralWorkplace,Advanced
+burn rate,The rate at which a team or project is spending its allocated budget or consuming resources,GeneralWorkplace,Intermediate
+feature request,A formal or informal suggestion for adding new functionality to a product from a user,GeneralWorkplace,Beginner
+user feedback,Input from users about their experience / problems and needs when using a product,GeneralWorkplace,Beginner
+net promoter score,A metric measuring customer loyalty based on the likelihood that users would recommend the product,GeneralWorkplace,Intermediate
+pain point,A specific recurring problem or frustration experienced by users or customers,GeneralWorkplace,Beginner
+user experience,The overall quality of a person's interaction with a product including ease of use and satisfaction,GeneralWorkplace,Beginner
+usability,How easily users can learn to operate a system and accomplish their intended tasks,GeneralWorkplace,Beginner
+accessibility,The degree to which a product can be used effectively by people with diverse abilities and needs,GeneralWorkplace,Intermediate
+localization,Adapting software to support a specific locale including language / date format and regional conventions,GeneralWorkplace,Intermediate
+internationalization,Designing software to support multiple locales without requiring core engineering changes per region,GeneralWorkplace,Advanced
+go-live,The date on which a new system or feature becomes officially available to end users in production,GeneralWorkplace,Beginner
+cutover,The transition from an old system to a new replacement system,GeneralWorkplace,Intermediate
+rollout plan,A documented strategy for releasing a new system or feature progressively to users,GeneralWorkplace,Intermediate
+pilot program,A small-scale trial of a new system or process conducted before committing to full rollout,GeneralWorkplace,Intermediate
+early adopter,A person who adopts new technology or processes before the majority of potential users,GeneralWorkplace,Beginner
+digital transformation,Integrating digital technology across all areas of a business to fundamentally improve operations,GeneralWorkplace,Intermediate
+technical roadmap,A timeline showing planned technical improvements and architecture evolution decisions,GeneralWorkplace,Intermediate
+architectural review,A formal assessment of a system design against technical standards and best practices,GeneralWorkplace,Advanced
+on-premises,Software or infrastructure hosted and maintained within the organization's own data centre,GeneralWorkplace,Beginner
+hybrid cloud,An environment combining private on-premises infrastructure with public cloud resources,GeneralWorkplace,Intermediate
+meeting hygiene,Practices that make meetings more effective such as using agendas / starting on time and publishing notes,GeneralWorkplace,Intermediate
+context switching cost,The measurable productivity loss caused by frequently shifting between different unrelated tasks,GeneralWorkplace,Intermediate
+deep work,A state of distraction-free concentration allowing high-quality output on cognitively demanding tasks,GeneralWorkplace,Intermediate
+flow state,A mental state of complete immersion and energized focus producing peak performance in an activity,GeneralWorkplace,Intermediate
+pair working,Two people actively collaborating on the same task to improve quality and share knowledge,GeneralWorkplace,Intermediate
+mob working,An entire group working together on a single task at one time with rotating active roles,GeneralWorkplace,Advanced
+escalation matrix,A chart defining who should be contacted at each severity level of an escalating issue,GeneralWorkplace,Intermediate
+proactive maintenance,Performing preventive work before problems occur to reduce the likelihood of future failures,GeneralWorkplace,Intermediate
+inclusive communication,Using language and practices ensuring all team members can participate equally and feel heard,GeneralWorkplace,Intermediate
+action-driven meeting,A meeting structured to produce concrete assigned actions rather than just discussion,GeneralWorkplace,Intermediate
+retrospective outcome,The decisions and committed improvement actions resulting from a team retrospective meeting,GeneralWorkplace,Beginner
+async first,A communication approach that defaults to asynchronous methods to minimize unnecessary synchronous meetings,GeneralWorkplace,Intermediate
+open door policy,A management practice where leaders make themselves available for unscheduled employee conversations,GeneralWorkplace,Beginner
+knowledge base,A centralized repository of documented information and solutions accessible to the whole team,GeneralWorkplace,Beginner
+post-implementation review,A formal assessment after a project or release evaluating outcomes against original objectives,GeneralWorkplace,Advanced
+time boxing,Allocating a fixed maximum time to a task or discussion and stopping when that time expires,GeneralWorkplace,Beginner
+scope freeze,A decision to stop accepting new requirements in order to protect a project's committed timeline,GeneralWorkplace,Intermediate
+technical briefing,A meeting providing detailed technical information to stakeholders who need to understand a system,GeneralWorkplace,Intermediate
+walkthrough,A structured review of a document / code or design where the author leads participants through it,GeneralWorkplace,Intermediate

@@ -1,0 +1,138 @@
+Term,Meaning,Category,Difficulty
+continuous deployment,Automatically releasing every code change that passes automated tests directly to production,DevOps,Intermediate
+build automation,Using tools to automatically compile / test and package software on each code change,DevOps,Beginner
+version control,A system that tracks changes to files over time and allows reverting to previous states,DevOps,Beginner
+source control,Synonym for version control: managing code changes in a shared repository,DevOps,Beginner
+git,A distributed version control system tracking changes in source code across a team,DevOps,Beginner
+commit,A snapshot of changes saved to a version control repository with a descriptive message,DevOps,Beginner
+push,Sending local commits to a remote repository so teammates can access the changes,DevOps,Beginner
+pull,Fetching and integrating changes from a remote repository into the local branch,DevOps,Beginner
+branch,An independent line of development within a version control repository,DevOps,Beginner
+merge,Combining changes from one branch into another to unify development work,DevOps,Beginner
+tag,A named pointer to a specific commit used to mark release versions in the repository,DevOps,Beginner
+repository,A storage location containing code and its full history of changes over time,DevOps,Beginner
+clone,Creating a local copy of a remote repository including all its history,DevOps,Beginner
+fork,A personal copy of a repository used to propose changes without affecting the original,DevOps,Beginner
+Dockerfile,A script containing instructions to build a Docker container image step by step,DevOps,Intermediate
+container image,A lightweight portable package containing application code and all its runtime dependencies,DevOps,Beginner
+container registry,A service for storing and distributing container images across teams and environments,DevOps,Intermediate
+base image,The starting image upon which a custom container image is built using a Dockerfile,DevOps,Intermediate
+layer,An immutable filesystem change stacked with other layers to form a complete container image,DevOps,Advanced
+Docker Compose,A tool for defining and running multi-container Docker applications from a single YAML file,DevOps,Intermediate
+build stage,A step within a CI/CD pipeline that compiles and packages the application into an artifact,DevOps,Beginner
+test stage,A step within a CI/CD pipeline that runs automated tests against the built artifact,DevOps,Beginner
+deploy stage,A step within a CI/CD pipeline that releases the artifact to a target environment,DevOps,Beginner
+environment,A distinct configuration of infrastructure for running software such as dev / staging or production,DevOps,Beginner
+staging environment,A pre-production environment that closely mirrors production for final integration testing,DevOps,Intermediate
+production environment,The live environment where end users interact with the running software,DevOps,Beginner
+development environment,A local or shared workspace used by developers to write and test code,DevOps,Beginner
+blue-green deployment,A release strategy maintaining two identical production environments to enable zero-downtime switching,DevOps,Intermediate
+rolling deployment,A release strategy that incrementally replaces old instances with new ones one at a time,DevOps,Intermediate
+feature toggle,A configuration switch that enables or disables a feature without deploying new code,DevOps,Intermediate
+dark launch,Releasing a feature to production without exposing it to users to test system behaviour,DevOps,Advanced
+smoke test,A quick set of tests verifying that the most critical functions of a deployment work correctly,DevOps,Intermediate
+health check,An automated endpoint or script that verifies a service is running correctly,DevOps,Beginner
+uptime,The percentage of time a system is operational and fully available to users,DevOps,Beginner
+downtime,A period during which a system is unavailable to users due to failure or maintenance,DevOps,Beginner
+SLA,Service Level Agreement: a contract defining the expected level of service availability and performance,DevOps,Intermediate
+SLO,Service Level Objective: a specific measurable target for a service metric such as uptime percentage,DevOps,Intermediate
+SLI,Service Level Indicator: a metric used to measure whether a service level objective is being met,DevOps,Intermediate
+error budget,The allowable amount of downtime or errors before a service level objective is violated,DevOps,Advanced
+on-call rotation,A schedule of engineers responsible for responding to production incidents after business hours,DevOps,Intermediate
+incident,An unplanned interruption or degradation of a service running in production,DevOps,Beginner
+incident response,The process of detecting / triaging / resolving and learning from production incidents,DevOps,Intermediate
+post-mortem,A written analysis of an incident documenting what happened / why and how to prevent recurrence,DevOps,Intermediate
+blameless post-mortem,A post-mortem focused on finding systemic improvements rather than assigning individual fault,DevOps,Intermediate
+root cause analysis,A method for identifying the fundamental reason an incident or defect occurred,DevOps,Intermediate
+mean time to recovery,The average time required to restore a service to full operation after a failure occurs,DevOps,Intermediate
+mean time between failures,The average time between consecutive failures of a running service,DevOps,Intermediate
+observability,The ability to understand the internal state of a system by examining its external outputs,DevOps,Intermediate
+monitoring,Continuously collecting and analysing metrics to detect issues in a running production system,DevOps,Beginner
+alerting,Automatically notifying on-call engineers when a metric crosses a defined threshold,DevOps,Intermediate
+logging,Recording discrete timestamped events from a system for debugging and audit purposes,DevOps,Beginner
+log aggregation,Collecting logs from multiple services into a central system for unified search and analysis,DevOps,Intermediate
+distributed tracing,Tracking the path of a single request as it moves through multiple microservices,DevOps,Advanced
+metric,A numerical measurement of system behaviour collected at regular intervals over time,DevOps,Beginner
+dashboard,A visual display of key metrics providing an at-a-glance overview of system health,DevOps,Beginner
+Prometheus,An open-source monitoring system and time-series database widely used in cloud-native environments,DevOps,Intermediate
+Grafana,An open-source analytics and visualisation platform commonly paired with Prometheus for dashboards,DevOps,Intermediate
+ELK stack,Elasticsearch plus Logstash plus Kibana: a popular log management and analysis platform,DevOps,Intermediate
+OpenTelemetry,A vendor-neutral open standard for collecting distributed traces / metrics and logs,DevOps,Advanced
+chaos engineering,The practice of deliberately introducing failures to test a system's resilience in production,DevOps,Advanced
+game day,A scheduled event where teams practice incident response procedures in a simulated failure scenario,DevOps,Advanced
+disaster recovery,A set of procedures to restore systems and data after a catastrophic failure event,DevOps,Intermediate
+backup,A copy of data stored separately to allow restoration after data loss or corruption,DevOps,Beginner
+restore,The process of recovering data or a system from a backup after a failure,DevOps,Beginner
+failover,Automatically switching to a redundant system when the primary system fails or becomes unavailable,DevOps,Intermediate
+high availability,A design approach ensuring a system remains operational and accessible despite component failures,DevOps,Intermediate
+redundancy,Duplicating critical system components to eliminate single points of failure,DevOps,Intermediate
+load balancer,A system that distributes incoming traffic across multiple backend instances to prevent overload,DevOps,Intermediate
+auto-scaling,Automatically adding or removing instances of a service based on current demand or metrics,DevOps,Intermediate
+horizontal scaling,Adding more instances of a service to distribute load rather than upgrading a single instance,DevOps,Intermediate
+vertical scaling,Increasing the CPU or memory resources of a single instance to handle increased load,DevOps,Intermediate
+infrastructure drift,The divergence between the actual infrastructure state and the desired state defined in code,DevOps,Advanced
+idempotent,An operation that produces the same result regardless of how many times it is applied,DevOps,Advanced
+immutable infrastructure,A practice of replacing rather than modifying servers to ensure every deployment is consistent,DevOps,Advanced
+configuration management,The process of systematically managing and maintaining system configurations across environments,DevOps,Intermediate
+Ansible,An open-source automation tool for configuration management and application deployment via YAML playbooks,DevOps,Intermediate
+Terraform,An open-source infrastructure as code tool for provisioning cloud resources declaratively,DevOps,Intermediate
+GitOps,A practice using Git as the single source of truth for infrastructure and deployment configuration,DevOps,Advanced
+ArgoCD,A declarative GitOps continuous delivery tool that syncs Kubernetes deployments with Git repositories,DevOps,Advanced
+Helm,A package manager for Kubernetes that simplifies deploying and managing complex applications,DevOps,Intermediate
+Helm chart,A collection of YAML templates defining a Kubernetes application's complete deployment configuration,DevOps,Intermediate
+namespace,A logical partition within a Kubernetes cluster used to isolate resources between teams or apps,DevOps,Intermediate
+secret,A Kubernetes object used to store sensitive information such as passwords and API keys securely,DevOps,Intermediate
+ConfigMap,A Kubernetes object for storing non-sensitive configuration data as key-value pairs,DevOps,Intermediate
+ingress,A Kubernetes resource managing external HTTP and HTTPS access to services within a cluster,DevOps,Intermediate
+RBAC,Role-Based Access Control: restricting system access based on the roles assigned to each user,DevOps,Intermediate
+shift left,Moving testing and security practices earlier in the development lifecycle to catch issues sooner,DevOps,Intermediate
+DevSecOps,Integrating security practices and tooling into the DevOps workflow at every stage,DevOps,Intermediate
+SAST,Static Application Security Testing: analyzing source code for vulnerabilities without executing it,DevOps,Intermediate
+DAST,Dynamic Application Security Testing: testing a running application for security vulnerabilities,DevOps,Intermediate
+dependency scanning,Automatically checking third-party libraries for known security vulnerabilities,DevOps,Intermediate
+container scanning,Analyzing container images for known vulnerabilities before deploying them to any environment,DevOps,Intermediate
+supply chain security,Protecting the software delivery pipeline from tampering or compromise at any stage,DevOps,Advanced
+SBOM,Software Bill of Materials: a complete list of all components and dependencies in a software product,DevOps,Advanced
+zero trust,A security model requiring verification for every access request regardless of network location,DevOps,Advanced
+secret management,Securely storing / distributing and rotating sensitive credentials used by services and pipelines,DevOps,Intermediate
+least privilege,Granting users and services only the minimum permissions required for their specific function,DevOps,Intermediate
+audit log,A chronological record of all access and change events in a system for security and compliance,DevOps,Intermediate
+CVE,Common Vulnerabilities and Exposures: a public list of known cybersecurity vulnerabilities and their severities,DevOps,Intermediate
+patch management,The process of distributing and applying software updates to fix known vulnerabilities,DevOps,Intermediate
+golden image,A pre-configured and tested system image used as the base for deploying all new instances,DevOps,Advanced
+artifact repository,A storage system for build artifacts such as binaries / Docker images and package libraries,DevOps,Intermediate
+package manager,A tool that automates the installation / upgrading and management of software packages,DevOps,Beginner
+lockfile,A file recording the exact versions of all dependencies to ensure reproducible and consistent builds,DevOps,Intermediate
+reproducible build,A build process that always produces identical byte-for-byte output given the same source input,DevOps,Advanced
+build cache,Stored results from previous build steps reused to speed up subsequent pipeline runs significantly,DevOps,Intermediate
+flaky test,A test that produces inconsistent pass or fail results without any corresponding code changes,DevOps,Intermediate
+test coverage,The percentage of production code lines executed by the automated test suite,DevOps,Intermediate
+pipeline as code,Defining CI/CD pipelines in source-controlled YAML files alongside application code in the repo,DevOps,Intermediate
+runner,An agent that executes pipeline jobs in a CI/CD system such as GitHub Actions or Azure Pipelines,DevOps,Intermediate
+matrix build,A CI strategy running the same job across multiple combinations of parameters simultaneously,DevOps,Advanced
+artifact promotion,Moving a build artifact through successive environments from dev through staging to production,DevOps,Intermediate
+release gate,An automated or manual checkpoint that must be passed before a deployment proceeds to the next stage,DevOps,Intermediate
+approval workflow,A process requiring one or more human approvals before a deployment or change is applied,DevOps,Intermediate
+change management,The formal process of requesting / reviewing / approving and implementing changes to a production system,DevOps,Intermediate
+rollback plan,A documented procedure for reverting a deployment if it causes unexpected problems in production,DevOps,Intermediate
+traffic shifting,Gradually redirecting user requests from an old version of a service to a newly deployed version,DevOps,Advanced
+deployment frequency,How often code is successfully deployed to production: a key DORA metric for engineering performance,DevOps,Intermediate
+canary deployment,Releasing new code to a small percentage of users before rolling out to the full user base,DevOps,Advanced
+feature branch workflow,A development strategy where each feature is built on a dedicated short-lived branch,DevOps,Intermediate
+infrastructure testing,Automated testing of infrastructure code to verify it behaves as expected before deployment,DevOps,Advanced
+chaos monkey,A tool that randomly terminates instances in production to test system resilience,DevOps,Advanced
+runbook,A step-by-step operational guide for executing common infrastructure tasks or incident responses,DevOps,Intermediate
+self-healing system,A system that automatically detects and recovers from failures without human intervention,DevOps,Advanced
+observability platform,An integrated toolset providing unified visibility into logs / metrics and traces across services,DevOps,Advanced
+golden signal,One of the four key observability metrics: latency / traffic / errors and saturation,DevOps,Advanced
+latency,The time taken for a system to respond to a request measured in milliseconds,DevOps,Beginner
+error rate,The percentage of requests that result in errors over a given time period,DevOps,Intermediate
+saturation,The degree to which a system resource (CPU / memory / disk) is being fully utilized,DevOps,Intermediate
+deployment window,A planned time period during which deployments to production are permitted,DevOps,Intermediate
+maintenance window,A scheduled period during which system maintenance that may cause disruption is performed,DevOps,Intermediate
+hotfix pipeline,A fast-track CI/CD pipeline designed for quickly deploying critical production fixes,DevOps,Advanced
+integration environment,A shared environment where code from multiple teams is integrated and tested together,DevOps,Intermediate
+smoke test suite,A collection of fast critical tests run immediately after deployment to verify basic functionality,DevOps,Intermediate
+pipeline trigger,An event or condition that automatically initiates a CI/CD pipeline run,DevOps,Beginner
+secret rotation,Automatically updating credentials and secrets at regular intervals to limit exposure risk,DevOps,Advanced
+environment parity,Ensuring development / staging and production environments are configured as similarly as possible,DevOps,Advanced

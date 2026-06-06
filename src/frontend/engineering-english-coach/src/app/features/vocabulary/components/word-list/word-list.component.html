@@ -1,0 +1,87 @@
+<div class="toolbar flex-row gap-16 mb-16">
+  <h1>Vocabulary</h1>
+  <span class="spacer"></span>
+  <button mat-flat-button color="primary" routerLink="new">
+    <mat-icon>add</mat-icon> Add Word
+  </button>
+</div>
+
+<div class="filters flex-row gap-16 mb-16">
+  <mat-form-field appearance="outline">
+    <mat-label>Search</mat-label>
+    <input matInput [(ngModel)]="search" (ngModelChange)="loadWords()" placeholder="Search terms..." />
+    <mat-icon matSuffix>search</mat-icon>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Category</mat-label>
+    <mat-select [(ngModel)]="category" (ngModelChange)="loadWords()">
+      <mat-option value="">All</mat-option>
+      @for (cat of categories; track cat) {
+        <mat-option [value]="cat">{{ cat }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Difficulty</mat-label>
+    <mat-select [(ngModel)]="difficulty" (ngModelChange)="loadWords()">
+      <mat-option value="">All</mat-option>
+      @for (diff of difficulties; track diff) {
+        <mat-option [value]="diff">{{ diff }}</mat-option>
+      }
+    </mat-select>
+  </mat-form-field>
+</div>
+
+<table mat-table [dataSource]="words()" class="full-width mat-elevation-z2">
+  <ng-container matColumnDef="term">
+    <th mat-header-cell *matHeaderCellDef>Term</th>
+    <td mat-cell *matCellDef="let word">
+      <strong>{{ word.term }}</strong>
+      <button mat-icon-button class="speak-btn" (click)="$event.stopPropagation(); speak(word.term)" title="Listen">
+        <mat-icon>volume_up</mat-icon>
+      </button>
+    </td>
+  </ng-container>
+
+  <ng-container matColumnDef="category">
+    <th mat-header-cell *matHeaderCellDef>Category</th>
+    <td mat-cell *matCellDef="let word">{{ word.categoryName ?? word.category }}</td>
+  </ng-container>
+
+  <ng-container matColumnDef="difficulty">
+    <th mat-header-cell *matHeaderCellDef>Difficulty</th>
+    <td mat-cell *matCellDef="let word">{{ word.difficultyName ?? word.difficulty }}</td>
+  </ng-container>
+
+  <ng-container matColumnDef="reviewCount">
+    <th mat-header-cell *matHeaderCellDef>Reviews</th>
+    <td mat-cell *matCellDef="let word">{{ word.reviewCount }}</td>
+  </ng-container>
+
+  <ng-container matColumnDef="nextReviewDate">
+    <th mat-header-cell *matHeaderCellDef>Next Review</th>
+    <td mat-cell *matCellDef="let word">{{ word.nextReviewDate | date:'mediumDate' }}</td>
+  </ng-container>
+
+  <ng-container matColumnDef="actions">
+    <th mat-header-cell *matHeaderCellDef></th>
+    <td mat-cell *matCellDef="let word">
+      <button mat-icon-button [routerLink]="[word.id]" title="View"><mat-icon>visibility</mat-icon></button>
+      <button mat-icon-button [routerLink]="[word.id, 'edit']" title="Edit"><mat-icon>edit</mat-icon></button>
+      <button mat-icon-button color="warn" (click)="deleteWord(word)" title="Delete"><mat-icon>delete</mat-icon></button>
+    </td>
+  </ng-container>
+
+  <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+  <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+  @if (words().length === 0) {
+    <tr class="mat-row">
+      <td class="mat-cell text-center" [attr.colspan]="displayedColumns.length">
+        No words found. <a routerLink="new">Add your first word.</a>
+      </td>
+    </tr>
+  }
+</table>

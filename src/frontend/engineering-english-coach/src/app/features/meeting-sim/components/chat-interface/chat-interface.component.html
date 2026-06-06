@@ -1,0 +1,121 @@
+@if (conversation(); as conv) {
+  <div class="chat-page">
+    <div class="chat-header flex-row mb-16">
+      <div>
+        <h2>{{ conv.meetingActivityName }}</h2>
+        <span class="role-label">Your role: {{ conv.userRoleName }} · AI counterpart: {{ conv.counterpartRoleName }}</span>
+        <div class="role-label">Difficulty: {{ conv.difficultyProfileName }} · CEFR {{ conv.cefrLevel }}</div>
+      </div>
+      <span class="spacer"></span>
+      @if (speech.speaking()) {
+        <button mat-icon-button (click)="stopSpeaking()" matTooltip="Stop speaking" color="warn">
+          <mat-icon>stop</mat-icon>
+        </button>
+      }
+      <button mat-button routerLink="/meeting-sim">Back</button>
+      @if (conv.isActive) {
+        <button mat-stroked-button (click)="pauseConversation()">
+          <mat-icon>pause</mat-icon> Pause
+        </button>
+        <button mat-stroked-button color="warn" (click)="endConversation()">End Meeting</button>
+      }
+      @if (conv.isPaused) {
+        <button mat-stroked-button color="primary" (click)="resumeConversation()">
+          <mat-icon>play_arrow</mat-icon> Resume
+        </button>
+        <button mat-stroked-button color="warn" (click)="endConversation()">End Meeting</button>
+      }
+    </div>
+
+    <div class="messages-container">
+      @for (msg of conv.messages; track msg.id) {
+        <div class="message-wrapper" [class.user-message]="msg.role === 'user'" [class.assistant-message]="msg.role === 'assistant'">
+          <mat-card class="message-card">
+            <mat-card-content>
+              <p class="message-content">{{ msg.content }}</p>
+              @if (msg.role === 'assistant') {
+                <button mat-icon-button class="speak-btn" (click)="speakMessage(msg.content)" matTooltip="Listen">
+                  <mat-icon>volume_up</mat-icon>
+                </button>
+              }
+            </mat-card-content>
+          </mat-card>
+
+          @if (msg.role === 'user' && hasFeedback(msg)) {
+            <mat-expansion-panel class="feedback-panel">
+              <mat-expansion-panel-header>
+                <mat-panel-title><mat-icon>school</mat-icon> Coaching Feedback</mat-panel-title>
+              </mat-expansion-panel-header>
+              @if (msg.grammarFeedback) {
+                <p><strong>Grammar:</strong> {{ msg.grammarFeedback }}</p>
+              }
+              @if (msg.vocabularyFeedback) {
+                <p><strong>Vocabulary:</strong> {{ msg.vocabularyFeedback }}</p>
+              }
+              @if (msg.betterWording) {
+                <p><strong>Better wording:</strong> {{ msg.betterWording }}</p>
+              }
+            </mat-expansion-panel>
+          }
+        </div>
+      }
+      <div #messagesEnd></div>
+    </div>
+
+    @if (conv.isActive) {
+      <div class="hints-toolbar flex-row gap-8 mb-8">
+        <button mat-stroked-button (click)="requestHints()" [disabled]="loadingHints()" class="hints-btn">
+          @if (loadingHints()) {
+            <mat-spinner diameter="16"></mat-spinner>
+          } @else {
+            <mat-icon>lightbulb</mat-icon>
+          }
+          Get Hints
+        </button>
+        @if (hints().length > 0) {
+          <button mat-icon-button (click)="hints.set([])" matTooltip="Dismiss hints">
+            <mat-icon>close</mat-icon>
+          </button>
+        }
+      </div>
+      @if (hints().length > 0) {
+        <mat-chip-set class="hints-chips mb-8">
+          @for (hint of hints(); track hint) {
+            <mat-chip (click)="useHint(hint)" class="hint-chip" matTooltip="Click to use this phrase">
+              {{ hint }}
+            </mat-chip>
+          }
+        </mat-chip-set>
+      }
+      <div class="input-area flex-row gap-16">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Your message</mat-label>
+          <textarea matInput [(ngModel)]="messageInput"
+                    (keydown.enter)="$event.preventDefault(); send()"
+                    rows="2"
+                    placeholder="Type or speak your response..."></textarea>
+        </mat-form-field>
+        <button mat-stroked-button [color]="speech.recording() ? 'warn' : 'primary'"
+                (click)="toggleVoiceInput()" [matTooltip]="speech.recording() ? 'Stop recording' : 'Voice input'" [class.recording-pulse]="speech.recording()">
+          <mat-icon>{{ speech.recording() ? 'mic' : 'mic_none' }}</mat-icon>
+        </button>
+        <button mat-flat-button color="primary" (click)="send()" [disabled]="!messageInput.trim() || sending()">
+          <mat-icon>send</mat-icon>
+        </button>
+      </div>
+      @if (speech.error()) {
+        <div class="speech-error text-center" (click)="speech.clearError()">
+          <mat-icon>error_outline</mat-icon> {{ speech.error() }}
+        </div>
+      }
+    } @else if (conv.isPaused) {
+      <div class="ended-banner text-center mt-16">
+        <mat-chip color="accent" selected>Meeting Paused — click Resume to continue</mat-chip>
+      </div>
+    } @else {
+      <div class="ended-banner text-center mt-16">
+        <mat-chip color="warn" selected>Meeting Ended</mat-chip>
+      </div>
+    }
+  </div>
+}

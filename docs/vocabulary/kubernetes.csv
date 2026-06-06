@@ -1,0 +1,80 @@
+Term,Meaning,Category,Difficulty
+cluster,A set of nodes that run containerized applications managed by Kubernetes,Kubernetes,Beginner
+node,A worker machine in a Kubernetes cluster that runs pods,Kubernetes,Beginner
+control plane,The set of components that manage the cluster state and schedule workloads,Kubernetes,Intermediate
+kubelet,An agent running on each node that ensures containers are running in pods as specified,Kubernetes,Intermediate
+kube-proxy,A network proxy running on each node implementing Kubernetes service networking rules,Kubernetes,Advanced
+etcd,A distributed key-value store used as the backing store for all Kubernetes cluster data,Kubernetes,Advanced
+API server,The Kubernetes control plane component that exposes the Kubernetes REST API,Kubernetes,Intermediate
+scheduler,The Kubernetes component that assigns pods to nodes based on resource requirements and constraints,Kubernetes,Intermediate
+controller manager,A control plane component running controllers that regulate the desired state of the cluster,Kubernetes,Advanced
+Deployment,A Kubernetes object that manages a set of identical pods ensuring the desired count is always running,Kubernetes,Beginner
+ReplicaSet,A Kubernetes object that maintains a stable set of replica pods running at any given time,Kubernetes,Intermediate
+StatefulSet,A Kubernetes workload for managing stateful applications with stable network identities and persistent storage,Kubernetes,Advanced
+DaemonSet,A Kubernetes object ensuring a copy of a pod runs on all or selected nodes in the cluster,Kubernetes,Advanced
+Job,A Kubernetes object that creates one or more pods and ensures they run to successful completion,Kubernetes,Intermediate
+CronJob,A Kubernetes object that runs Jobs on a scheduled time basis similar to a cron expression,Kubernetes,Intermediate
+Service,A Kubernetes object providing a stable network endpoint for accessing a set of pods,Kubernetes,Beginner
+ClusterIP,The default Kubernetes service type making a service accessible only within the cluster,Kubernetes,Intermediate
+NodePort,A Kubernetes service type exposing a service on a static port on each node's external IP,Kubernetes,Intermediate
+LoadBalancer,A Kubernetes service type that provisions an external cloud load balancer for a service,Kubernetes,Intermediate
+PersistentVolume,A cluster-wide storage resource provisioned independently of any individual pod lifecycle,Kubernetes,Intermediate
+PersistentVolumeClaim,A request by a pod for a specific amount and type of persistent storage,Kubernetes,Intermediate
+StorageClass,A Kubernetes object describing the type of storage and the provisioner for dynamic allocation,Kubernetes,Advanced
+resource request,The minimum CPU or memory a container needs used by the scheduler for pod placement,Kubernetes,Intermediate
+resource limit,The maximum CPU or memory a container is allowed to consume before being throttled or restarted,Kubernetes,Intermediate
+liveness probe,A periodic check that determines whether a container is alive triggering a restart if it fails,Kubernetes,Intermediate
+readiness probe,A periodic check that determines whether a container is ready to accept incoming traffic,Kubernetes,Intermediate
+startup probe,A check determining when a container application has fully started preventing premature liveness checks,Kubernetes,Advanced
+HPA,Horizontal Pod Autoscaler: a Kubernetes object that automatically scales pod count based on metrics,Kubernetes,Advanced
+VPA,Vertical Pod Autoscaler: a tool that automatically adjusts pod resource requests based on historical usage,Kubernetes,Advanced
+node affinity,Rules that influence which nodes pods are scheduled on based on node labels,Kubernetes,Advanced
+pod affinity,Rules influencing pod placement based on the labels of already-running pods on a node,Kubernetes,Advanced
+taint,A property on a node that prevents pods without a matching toleration from being scheduled there,Kubernetes,Advanced
+toleration,A pod setting allowing it to be scheduled on nodes with matching taints,Kubernetes,Advanced
+label,A key-value pair attached to Kubernetes objects used for identification and selection by controllers,Kubernetes,Beginner
+annotation,Non-identifying key-value metadata attached to Kubernetes objects for tooling and documentation,Kubernetes,Intermediate
+selector,A query mechanism used to identify a set of Kubernetes objects based on their labels,Kubernetes,Intermediate
+init container,A container that runs to completion before the main application containers start in a pod,Kubernetes,Advanced
+sidecar container,A container running alongside the main container in a pod sharing the same network and storage,Kubernetes,Intermediate
+multi-container pod,A pod running multiple cooperating containers that share network interfaces and volumes,Kubernetes,Advanced
+PodDisruptionBudget,A policy limiting the number of pods that can be simultaneously unavailable during voluntary disruptions,Kubernetes,Advanced
+rolling update,A Kubernetes deployment strategy that gradually replaces pods with new versions one at a time,Kubernetes,Intermediate
+recreate strategy,A deployment strategy that terminates all existing pods before creating new replacement pods,Kubernetes,Intermediate
+ImagePullSecret,A Kubernetes secret containing credentials for pulling images from a private container registry,Kubernetes,Intermediate
+CoreDNS,The default DNS server in Kubernetes used for service discovery within the cluster,Kubernetes,Advanced
+CNI,Container Network Interface: a plugin standard defining how networking is implemented in Kubernetes clusters,Kubernetes,Advanced
+CSI,Container Storage Interface: a standard for exposing block and file storage systems to container orchestrators,Kubernetes,Advanced
+containerd,A lightweight container runtime used as the default runtime in modern Kubernetes clusters,Kubernetes,Advanced
+CRD,Custom Resource Definition: an extension to the Kubernetes API allowing custom resource types to be defined,Kubernetes,Advanced
+operator,A Kubernetes extension encoding operational knowledge for managing a specific application automatically,Kubernetes,Advanced
+controller,A control loop that watches cluster state and works to bring it to the declared desired state,Kubernetes,Advanced
+reconciliation loop,The continuous process a Kubernetes controller uses to align the actual state with desired state,Kubernetes,Advanced
+desired state,The target configuration declared in Kubernetes manifests that controllers continuously work to achieve,Kubernetes,Intermediate
+manifest,A YAML or JSON file declaring the desired state of one or more Kubernetes resources,Kubernetes,Beginner
+kubectl,The command-line tool for interacting with and managing Kubernetes cluster resources,Kubernetes,Beginner
+kubeconfig,A file storing cluster connection settings and user credentials used by kubectl,Kubernetes,Intermediate
+context,A named set of access parameters including cluster / user and namespace stored in a kubeconfig file,Kubernetes,Intermediate
+ResourceQuota,A Kubernetes object limiting the total resources consumed within a namespace,Kubernetes,Advanced
+LimitRange,A Kubernetes policy setting default and maximum resource constraints for objects in a namespace,Kubernetes,Advanced
+NetworkPolicy,Rules defining which pods can communicate with each other and with external services,Kubernetes,Advanced
+RBAC role,A set of permissions to perform actions on specific Kubernetes resources within a namespace,Kubernetes,Intermediate
+RoleBinding,A Kubernetes object granting a role's permissions to a specific user / group or service account,Kubernetes,Intermediate
+ClusterRole,A non-namespaced RBAC role applying permissions across the entire Kubernetes cluster,Kubernetes,Advanced
+ServiceAccount,A non-human identity used by pods and services to interact with the Kubernetes API,Kubernetes,Intermediate
+node selector,A pod field constraining scheduling to nodes with specific labels,Kubernetes,Intermediate
+port forwarding,A kubectl command tunneling a local port to a port on a pod for local debugging,Kubernetes,Intermediate
+exec,A kubectl command for executing a shell command inside a running container,Kubernetes,Intermediate
+log streaming,Fetching real-time log output from a running container using kubectl logs command,Kubernetes,Beginner
+dry run,Simulating a kubectl operation to preview changes without actually applying them to the cluster,Kubernetes,Intermediate
+server-side apply,A Kubernetes feature allowing the API server to manage field ownership and merge configuration updates,Kubernetes,Advanced
+kustomize,A Kubernetes configuration management tool allowing overlay-based customization without templating,Kubernetes,Intermediate
+resource version,A Kubernetes field enabling optimistic concurrency control to prevent conflicting updates,Kubernetes,Advanced
+finalizer,A Kubernetes mechanism that delays deletion of an object until specific cleanup conditions are met,Kubernetes,Advanced
+owner reference,A metadata field linking a dependent Kubernetes object to its owning resource for garbage collection,Kubernetes,Advanced
+garbage collection,The Kubernetes process that automatically deletes objects no longer referenced by their owners,Kubernetes,Advanced
+pod eviction,Removing a running pod from a node due to resource pressure or planned node maintenance,Kubernetes,Advanced
+node drain,Safely evacuating all pods from a node before performing maintenance or decommissioning,Kubernetes,Advanced
+cluster upgrade,The process of updating the Kubernetes control plane and nodes to a newer version,Kubernetes,Advanced
+multi-cluster,An architecture where applications are deployed across multiple independent Kubernetes clusters,Kubernetes,Advanced
+federation,A mechanism for managing and synchronizing resources across multiple Kubernetes clusters,Kubernetes,Advanced

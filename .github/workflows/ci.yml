@@ -1,0 +1,125 @@
+name: CI — Engineering English Coach
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+env:
+  DOTNET_VERSION: '8.0.x'
+  NODE_VERSION: '20.x'
+  WORKING_DIR_BACKEND: src/backend
+  WORKING_DIR_FRONTEND: src/frontend/engineering-english-coach
+
+jobs:
+  # ─────────────────────────────────────────────
+  # JOB 1: Backend — Build, Unit Tests, Integration Tests
+  # ─────────────────────────────────────────────
+  backend:
+    name: Backend (.NET 8)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
+
+      - name: Restore NuGet packages
+        working-directory: ${{ env.WORKING_DIR_BACKEND }}
+        run: dotnet restore
+
+      - name: Build solution
+        working-directory: ${{ env.WORKING_DIR_BACKEND }}
+        run: dotnet build --no-restore --configuration Release
+
+      - name: Run unit tests
+        working-directory: ${{ env.WORKING_DIR_BACKEND }}
+        run: |
+          dotnet test \
+            ../../tests/EngineeringEnglishCoach.UnitTests/EngineeringEnglishCoach.UnitTests.csproj \
+            --no-build \
+            --configuration Release \
+            --logger "trx;LogFileName=unit-test-results.trx" \
+            --results-directory TestResults/Unit \
+            --collect:"XPlat Code Coverage"
+
+      - name: Run integration tests
+        working-directory: ${{ env.WORKING_DIR_BACKEND }}
+        env:
+          USE_MOCK_AI: 'true'
+        run: |
+          dotnet test \
+            ../../tests/EngineeringEnglishCoach.IntegrationTests/EngineeringEnglishCoach.IntegrationTests.csproj \
+            --no-build \
+            --configuration Release \
+            --logger "trx;LogFileName=integration-test-results.trx" \
+            --results-directory TestResults/Integration
+
+      - name: Upload test results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-test-results
+          path: |
+            ${{ env.WORKING_DIR_BACKEND }}/TestResults/
+            tests/**/TestResults/
+
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coverage-report
+          path: '**/coverage.cobertura.xml'
+
+  # ─────────────────────────────────────────────
+  # JOB 2: Frontend — Build, Lint, Unit Tests
+  # ─────────────────────────────────────────────
+  frontend:
+    name: Frontend (Angular 20)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: ${{ env.WORKING_DIR_FRONTEND }}/package-lock.json
+
+      - name: Install dependencies
+        working-directory: ${{ env.WORKING_DIR_FRONTEND }}
+        run: npm ci
+
+      - name: Lint
+        working-directory: ${{ env.WORKING_DIR_FRONTEND }}
+        run: npm run lint
+
+      - name: Build production
+        working-directory: ${{ env.WORKING_DIR_FRONTEND }}
+        run: npm run build -- --configuration production
+
+      - name: Run unit tests
+        working-directory: ${{ env.WORKING_DIR_FRONTEND }}
+        run: npm run test -- --watch=false --browsers=ChromeHeadless --code-coverage
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-dist
+          path: ${{ env.WORKING_DIR_FRONTEND }}/dist/
+
+      - name: Upload test results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontend-test-results
+          path: ${{ env.WORKING_DIR_FRONTEND }}/coverage/
+

@@ -1,0 +1,81 @@
+Term,Meaning,Category,Difficulty
+microservice,A small independently deployable service focused on a single well-defined business capability,CloudNative,Beginner
+monolith,A single deployable unit containing all application functionality tightly coupled together,CloudNative,Beginner
+strangler fig pattern,Incrementally replacing a monolith by building new functionality as microservices around it,CloudNative,Advanced
+API gateway,A server acting as the single entry point for clients routing requests to appropriate backend services,CloudNative,Intermediate
+circuit breaker,A pattern stopping requests to a failing downstream service allowing it time to recover,CloudNative,Intermediate
+bulkhead,A pattern isolating system components so a failure in one does not cascade to others,CloudNative,Advanced
+retry pattern,Automatically re-sending a failed request after a delay to handle transient failures,CloudNative,Intermediate
+timeout,A maximum wait period after which an unresponsive operation is abandoned and an error returned,CloudNative,Beginner
+idempotency key,A unique identifier sent with a request ensuring that repeating it has no additional effect,CloudNative,Advanced
+event-driven architecture,A design where loosely coupled components communicate asynchronously by producing and consuming events,CloudNative,Intermediate
+message queue,A buffer that stores messages between producer and consumer enabling asynchronous processing,CloudNative,Intermediate
+message broker,A middleware service that routes messages between producers and consumers reliably,CloudNative,Intermediate
+Apache Kafka,A distributed event streaming platform used for high-throughput durable message passing between services,CloudNative,Advanced
+RabbitMQ,An open-source message broker implementing AMQP for reliable message delivery between services,CloudNative,Intermediate
+event sourcing,Persisting system state as an ordered sequence of events rather than storing only the current value,CloudNative,Advanced
+CQRS,Command Query Responsibility Segregation: separating read and write operations into distinct models,CloudNative,Advanced
+saga pattern,A sequence of local transactions coordinated across microservices for distributed business consistency,CloudNative,Advanced
+outbox pattern,Writing events to a local outbox table in the same transaction as business data for reliable publishing,CloudNative,Advanced
+eventual consistency,A model where all replicas eventually converge to the same state given no new incoming updates,CloudNative,Advanced
+distributed transaction,A transaction spanning multiple services or databases that must all succeed or all be rolled back,CloudNative,Advanced
+service discovery,The mechanism by which services dynamically locate and connect to each other in a cluster,CloudNative,Intermediate
+Envoy,A high-performance open-source proxy designed for cloud-native service-to-service communication,CloudNative,Advanced
+Istio,An open-source service mesh providing traffic management / mutual TLS security and observability,CloudNative,Advanced
+Linkerd,A lightweight service mesh focused on simplicity and minimal latency overhead for Kubernetes,CloudNative,Advanced
+rate limiting,Controlling the maximum rate of incoming requests a service accepts to prevent overload,CloudNative,Intermediate
+throttling,Temporarily slowing or rejecting traffic to maintain service stability under high load conditions,CloudNative,Intermediate
+backpressure,A feedback mechanism signalling producers to slow down when consumers cannot keep up with demand,CloudNative,Advanced
+fan-out,Sending a single request or message to multiple downstream services simultaneously,CloudNative,Intermediate
+fan-in,Aggregating responses from multiple parallel calls into a single consolidated result,CloudNative,Intermediate
+reactive programming,An asynchronous programming model based on data streams and propagation of changes,CloudNative,Advanced
+non-blocking I/O,An I/O model allowing a thread to continue processing other work while waiting for a response,CloudNative,Advanced
+gRPC,A high-performance remote procedure call framework using HTTP/2 and Protocol Buffers,CloudNative,Intermediate
+REST,Representational State Transfer: an architectural style for building stateless scalable HTTP APIs,CloudNative,Beginner
+GraphQL,A query language for APIs that allows clients to request exactly the data they need in one call,CloudNative,Intermediate
+Protocol Buffers,A language-neutral binary serialization format used by gRPC for efficient data exchange,CloudNative,Intermediate
+OpenAPI,A specification for describing RESTful APIs in a machine-readable YAML or JSON document,CloudNative,Intermediate
+Swagger,A toolset for designing / building and documenting REST APIs based on the OpenAPI specification,CloudNative,Intermediate
+API versioning,Managing changes to an API while maintaining backward compatibility for existing consumers,CloudNative,Intermediate
+backward compatibility,Ensuring new versions of software or an API work correctly with older clients and data formats,CloudNative,Intermediate
+breaking change,A modification to an API or contract that is incompatible with and breaks existing consumers,CloudNative,Intermediate
+server-sent events,A technology where the server pushes a continuous stream of events to connected browser clients,CloudNative,Advanced
+WebSocket,A full-duplex communication protocol over a single TCP connection used for real-time applications,CloudNative,Intermediate
+pub/sub,Publish/Subscribe: a messaging pattern where publishers send events to topics consumed by multiple subscribers,CloudNative,Intermediate
+consumer group,A set of consumers that jointly read from a shared message topic distributing the workload,CloudNative,Advanced
+dead letter queue,A queue receiving messages that could not be successfully processed after multiple retry attempts,CloudNative,Intermediate
+stateless service,A service that does not retain client session state between individual requests,CloudNative,Beginner
+stateful service,A service that maintains persistent session or data state across multiple client interactions,CloudNative,Intermediate
+sidecar proxy,A proxy container deployed alongside the application container in the same Kubernetes pod,CloudNative,Advanced
+mTLS,Mutual TLS: both client and server authenticate each other using certificates for secure communication,CloudNative,Advanced
+traffic mirroring,Copying live production traffic to a secondary service for testing without affecting real users,CloudNative,Advanced
+load shedding,Deliberately dropping excess incoming requests to protect a service from becoming completely overloaded,CloudNative,Advanced
+cloud-native application,An application designed specifically to exploit cloud infrastructure's scalability and resilience,CloudNative,Beginner
+twelve-factor app,A methodology for building portable / scalable and maintainable software-as-a-service applications,CloudNative,Intermediate
+config externalisation,Storing all configuration outside the application code to support multiple deployment environments,CloudNative,Intermediate
+ephemeral process,A stateless short-lived process that starts quickly and can be stopped without data loss,CloudNative,Intermediate
+serverless,A cloud execution model where the provider manages all infrastructure and scales automatically per request,CloudNative,Intermediate
+FaaS,Function as a Service: running individual functions in response to events without managing any servers,CloudNative,Intermediate
+cold start,The latency experienced when a serverless function is invoked for the first time after being idle,CloudNative,Intermediate
+webhook,An HTTP callback triggered by an event that sends data to a pre-configured URL automatically,CloudNative,Intermediate
+SaaS,Software as a Service: delivering software applications over the internet on a subscription basis,CloudNative,Beginner
+PaaS,Platform as a Service: providing a cloud platform for building and deploying applications without infrastructure management,CloudNative,Beginner
+IaaS,Infrastructure as a Service: providing virtualized computing resources over the internet on demand,CloudNative,Beginner
+multi-tenancy,Serving multiple customers from a shared infrastructure while keeping their data completely isolated,CloudNative,Intermediate
+data residency,The requirement that data must be stored and processed only within a specific geographic region,CloudNative,Advanced
+geo-replication,Replicating data and services across multiple geographic regions for high availability and compliance,CloudNative,Advanced
+availability zone,A distinct data centre within a cloud region with independent power / cooling and networking,CloudNative,Intermediate
+CDN,Content Delivery Network: a distributed network of edge servers caching content close to end users,CloudNative,Intermediate
+edge computing,Processing data near its source rather than sending it to a centralised cloud data centre,CloudNative,Advanced
+service mesh,A dedicated infrastructure layer handling all service-to-service communication within a microservice system,CloudNative,Advanced
+mutual authentication,A security mechanism where both communicating parties verify each other's identity,CloudNative,Advanced
+contract-first design,Defining the API interface contract before implementing any service-side logic,CloudNative,Intermediate
+immutable deployment,Deploying services by replacing entire instances rather than modifying running ones in place,CloudNative,Advanced
+health endpoint,A dedicated API endpoint exposing the current operational status of a service for monitoring,CloudNative,Beginner
+graceful shutdown,The process of completing in-flight requests before stopping a service instance cleanly,CloudNative,Intermediate
+chaos testing,Deliberately injecting faults into a cloud-native system to validate its resilience and recovery behaviour,CloudNative,Advanced
+distributed cache,A caching layer shared across multiple service instances to reduce database load and latency,CloudNative,Intermediate
+cache invalidation,The process of removing or updating stale data in a cache when the underlying data changes,CloudNative,Advanced
+eventual availability,Ensuring a system can continue operating with degraded functionality during partial outages,CloudNative,Advanced
+service contract,A formal agreement on the API interface including request format / response structure and error codes,CloudNative,Intermediate
+API composition,Aggregating data from multiple microservices into a single response in a cloud-native API,CloudNative,Advanced

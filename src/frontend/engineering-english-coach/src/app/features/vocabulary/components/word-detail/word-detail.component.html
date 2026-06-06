@@ -1,0 +1,71 @@
+@if (word(); as w) {
+  <div class="flex-row gap-16 mb-16">
+    <h1>{{ w.term }}</h1>
+    <button mat-icon-button (click)="speak(w.term)" title="Listen to pronunciation">
+      <mat-icon>volume_up</mat-icon>
+    </button>
+    <span class="spacer"></span>
+    <button mat-button routerLink="/vocabulary">Back</button>
+    <button mat-stroked-button [routerLink]="['../', w.id, 'edit']">Edit</button>
+  </div>
+
+  <mat-card>
+    <mat-card-content>
+      <p><strong>Meaning:</strong> {{ w.meaning }}</p>
+      @if (w.chineseMeaning) {
+        <p class="chinese-meaning"><strong>中文释义:</strong> {{ w.chineseMeaning }}</p>
+      }
+      <p><strong>Category:</strong> {{ w.categoryName ?? w.category }} &nbsp; <strong>Difficulty:</strong> {{ w.difficultyName ?? w.difficulty }}</p>
+      @if (w.source) { <p><strong>Source:</strong> {{ w.source }}</p> }
+      @if (w.notes) { <p><strong>Notes:</strong> {{ w.notes }}</p> }
+      @if (w.tags.length > 0) {
+        <mat-chip-set>
+          @for (tag of w.tags; track tag) {
+            <mat-chip>{{ tag }}</mat-chip>
+          }
+        </mat-chip-set>
+      }
+    </mat-card-content>
+  </mat-card>
+
+  <mat-divider class="mt-24 mb-16" />
+
+  <div class="flex-row gap-16 mb-16">
+    <h2>AI Examples</h2>
+    <span class="spacer"></span>
+    <button mat-stroked-button (click)="generateExamples(false)" [disabled]="generating()">
+      <mat-icon>auto_awesome</mat-icon> Generate
+    </button>
+    @if (examples().length > 0) {
+      <button mat-stroked-button color="accent" (click)="generateExamples(true)" [disabled]="generating()">
+        <mat-icon>refresh</mat-icon> Regenerate
+      </button>
+    }
+  </div>
+
+  @if (examples().length > 0) {
+    <mat-card>
+      <mat-card-content>
+        @for (ex of examples(); track ex.id) {
+          <div class="example-item">
+            <div class="example-text">
+              <strong>{{ ex.contextName }}:</strong> {{ ex.sentence }}
+            </div>
+            <div class="example-actions">
+              <button mat-icon-button (click)="speak(ex.sentence)" title="Listen">
+                <mat-icon>volume_up</mat-icon>
+              </button>
+              <button mat-icon-button color="warn" (click)="deleteExample(ex.id)" title="Delete">
+                <mat-icon>delete</mat-icon>
+              </button>
+            </div>
+          </div>
+        }
+      </mat-card-content>
+    </mat-card>
+  } @else if (!generating()) {
+    <p><em>No AI examples yet. Click "Generate" to create example sentences in different engineering contexts.</em></p>
+  }
+} @else {
+  <p>Loading...</p>
+}

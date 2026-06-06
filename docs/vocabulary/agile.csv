@@ -1,0 +1,95 @@
+Term,Meaning,Category,Difficulty
+agile manifesto,A foundational document stating four values and twelve principles guiding agile software development,Agile,Beginner
+agile principle,One of twelve guidelines from the Agile Manifesto describing how to build software effectively,Agile,Beginner
+continuous delivery,The practice of keeping software in a releasable state at all times through automated pipelines,Agile,Intermediate
+continuous integration,The practice of merging all developer code changes into a shared branch multiple times per day,Agile,Intermediate
+test-driven development,Writing automated tests before writing the production code they are meant to validate,Agile,Intermediate
+refactoring,Restructuring existing code to improve its design without changing its external behaviour,Agile,Intermediate
+collective code ownership,A practice where any team member can read and modify any part of the codebase,Agile,Intermediate
+coding standard,An agreed set of rules for how code should be written and formatted in a project,Agile,Beginner
+working software,The primary measure of agile progress: software that functions correctly in the hands of users,Agile,Beginner
+customer collaboration,Prioritising ongoing engagement with the customer over rigid contract negotiation,Agile,Beginner
+responding to change,Adapting plans and priorities based on feedback rather than following a fixed upfront plan,Agile,Beginner
+individuals and interactions,The agile value of prioritising people and communication over processes and tools,Agile,Beginner
+face-to-face communication,Direct verbal interaction considered the most effective form of information transfer in a team,Agile,Beginner
+co-located team,A team whose members work in the same physical location,Agile,Beginner
+distributed team,A team whose members are spread across different locations or time zones,Agile,Beginner
+feature flag,A toggle mechanism allowing features to be enabled or disabled without deploying new code,Agile,Intermediate
+trunk-based development,A branching strategy where all developers commit frequently to a single main branch,Agile,Intermediate
+feature branch,A short-lived code branch dedicated to developing a single feature before merging,Agile,Beginner
+feedback loop,A cycle where output from one process is fed back as input to improve the next iteration,Agile,Beginner
+iterative development,A process of building software in repeated cycles of planning / building and reviewing,Agile,Beginner
+incremental delivery,Releasing software in small functional pieces rather than waiting to deliver everything at once,Agile,Beginner
+vertical slice,A thin end-to-end implementation of a feature spanning all technical layers of the system,Agile,Intermediate
+horizontal slice,Splitting work by technical layer (e.g. all UI first then all backend logic),Agile,Intermediate
+technical excellence,The commitment to applying best engineering practices to keep the codebase clean and adaptable,Agile,Intermediate
+simplicity,The art of maximizing work not done: building only what is necessary to satisfy the requirement,Agile,Beginner
+emergent design,Allowing architecture and design to evolve gradually based on working software rather than upfront plans,Agile,Advanced
+evolutionary architecture,A system architecture that supports guided incremental change across multiple technical dimensions,Agile,Advanced
+continuous improvement,The ongoing effort to enhance team processes / tools and practices through regular reflection,Agile,Beginner
+inspect and adapt,A fundamental agile cycle of examining the current state and making targeted adjustments,Agile,Beginner
+fail fast,A philosophy of quickly exposing problems early in development so they can be corrected at low cost,Agile,Intermediate
+user acceptance testing,Validation testing performed by the end user to confirm a feature meets their requirements,Agile,Intermediate
+regression testing,Testing to verify that previously working functionality has not been broken by recent changes,Agile,Intermediate
+exploratory testing,Unscripted testing where the tester simultaneously designs and executes tests based on observation,Agile,Intermediate
+test automation,Using software tools to run tests automatically and report pass or fail results,Agile,Intermediate
+behaviour-driven development,A development approach where acceptance criteria are written as human-readable scenarios,Agile,Intermediate
+given when then,The structured format used in BDD scenarios: precondition / action and expected outcome,Agile,Intermediate
+persona,A fictional character representing a specific type of user used to guide design decisions,Agile,Intermediate
+outcome over output,Measuring success by the value delivered to users rather than the number of features shipped,Agile,Intermediate
+hypothesis,A testable prediction about how a change to the product will affect user behaviour,Agile,Intermediate
+A/B testing,Comparing two versions of a feature with real users to determine which performs better,Agile,Intermediate
+validated learning,Demonstrating progress through evidence gained from real user feedback and measurement,Agile,Intermediate
+build measure learn,The lean startup loop of building a feature / measuring its impact and learning from results,Agile,Intermediate
+pivot,A structured change in product or strategy direction based on evidence gathered from testing,Agile,Intermediate
+lean thinking,A set of principles focused on eliminating waste and maximizing value delivered to the customer,Agile,Intermediate
+waste,Any activity that consumes resources but does not add direct value to the customer or product,Agile,Intermediate
+overproduction,Building more features or code than is immediately needed creating unnecessary inventory,Agile,Intermediate
+handoff,Passing work from one person or team to another which often introduces delays and loss of information,Agile,Intermediate
+context switching,Shifting attention between multiple unrelated tasks which reduces individual productivity,Agile,Beginner
+code smell,A surface indication in code that usually corresponds to a deeper design problem requiring attention,Agile,Intermediate
+clean code,Code that is easy to read / understand and maintain by any developer on the team,Agile,Intermediate
+SOLID principles,Five object-oriented design principles promoting maintainable and scalable software code,Agile,Advanced
+DRY principle,Don't Repeat Yourself: avoid duplication of logic by abstracting shared code into reusable components,Agile,Intermediate
+YAGNI,You Aren't Gonna Need It: don't add functionality unless it is necessary right now,Agile,Intermediate
+KISS principle,Keep It Simple: prefer simple solutions over unnecessarily complex ones whenever possible,Agile,Intermediate
+separation of concerns,The design principle of dividing a program into sections each addressing a separate responsibility,Agile,Intermediate
+dependency injection,A pattern where objects receive their dependencies from an external source rather than creating them,Agile,Intermediate
+open closed principle,A class should be open for extension but closed for modification to avoid breaking existing code,Agile,Advanced
+Liskov substitution principle,Objects of a superclass should be replaceable with objects of its subclasses without breaking behaviour,Agile,Advanced
+interface segregation,Clients should not be forced to depend on interfaces they do not use,Agile,Advanced
+dependency inversion,High-level modules should depend on abstractions rather than on low-level implementation details,Agile,Advanced
+design pattern,A reusable solution to a commonly occurring software design problem proven in practice,Agile,Intermediate
+anti-pattern,A common response to a recurring problem that is ineffective and often counterproductive,Agile,Intermediate
+code review,A systematic examination of source code by peers to identify defects and improve code quality,Agile,Beginner
+pull request,A request to merge code changes from one branch into another for team review and approval,Agile,Beginner
+branch strategy,The policy governing how and when developers create / use and merge code branches,Agile,Intermediate
+merge conflict,A situation where two branches have made conflicting changes to the same part of a file,Agile,Intermediate
+cherry pick,Selecting and applying a specific commit from one branch onto another branch,Agile,Advanced
+rebase,Reapplying commits on top of another base commit to create a cleaner linear history,Agile,Advanced
+squash,Combining multiple commits into one before merging to keep the main branch history clean,Agile,Intermediate
+code freeze,A period when no new features or changes are introduced to stabilize a release candidate,Agile,Intermediate
+release candidate,A version of software with potential to be the final release if all testing passes,Agile,Intermediate
+hotfix,An urgent patch applied directly to production to resolve a critical defect affecting users,Agile,Intermediate
+semantic versioning,A versioning scheme using MAJOR.MINOR.PATCH to communicate the nature of software changes,Agile,Intermediate
+changelog,A record of all notable changes made between software versions maintained in a file,Agile,Beginner
+feature freeze,A point in time when no new features are added so the team can focus on stabilization,Agile,Intermediate
+alpha release,An early unstable release for internal or very limited testing before beta phase,Agile,Beginner
+beta release,A pre-release version available to a wider audience for final testing before general availability,Agile,Beginner
+general availability,The point at which software is officially released to all users in production,Agile,Beginner
+velocity chart,A visual representation of story points completed per sprint over multiple sprints,Agile,Beginner
+capacity planning,Determining how much work a team can take on in a sprint based on member availability,Agile,Intermediate
+planning horizon,The future timeframe within which planning is considered meaningful and reliable,Agile,Intermediate
+agile coach,A practitioner who guides teams and organisations in adopting agile principles and practices,Agile,Intermediate
+retrospective action tracking,The practice of recording and following up on improvement actions agreed in retrospectives,Agile,Intermediate
+job to be done,A framework describing the underlying task a user is trying to accomplish with a product,Agile,Advanced
+product hypothesis,A specific assumption about the product that can be validated or invalidated through experimentation,Agile,Advanced
+iteration review,A meeting at the end of an iteration to demonstrate completed work and gather stakeholder feedback,Agile,Beginner
+definition of value,A shared understanding of what constitutes meaningful business value for the product team,Agile,Intermediate
+flow,The smooth continuous movement of work items through the development process without blockage,Agile,Intermediate
+throughput variability,The natural fluctuation in how many items a team delivers from one period to the next,Agile,Advanced
+acceptance test,A formal test verifying that a user story meets its agreed acceptance criteria completely,Agile,Intermediate
+walking skeleton,A minimal end-to-end implementation of a system proving the architecture and delivery pipeline work,Agile,Advanced
+technical debt interest,The ongoing cost paid in slower development caused by existing unresolved technical debt,Agile,Advanced
+broken window theory,The idea that small technical issues left unresolved signal that further degradation is acceptable,Agile,Advanced
+kata,A small practice exercise used to develop a specific programming skill through deliberate repetition,Agile,Advanced
